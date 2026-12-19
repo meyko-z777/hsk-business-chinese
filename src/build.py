@@ -10,9 +10,17 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 sys.path.insert(0, str(SRC))
-import content_hsk1 as C
+import content_hsk1, content_hsk2
 
-HSK1 = set((SRC / "hsk1_words.txt").read_text(encoding="utf-8").strip().split(","))
+def _words(name): return set((SRC / name).read_text(encoding="utf-8").strip().split(","))
+HSK1 = _words("hsk1_words.txt")
+HSK2 = _words("hsk2_words.txt")
+
+# Current level being built (set in main): content module, allowed words, page order.
+C = content_hsk1
+LV = {"key": "hsk1", "label": "HSK 1"}
+ALLOWED = HSK1
+ORDER = []
 NUM_CHARS = set("零一二三四五六七八九十百千两")
 PUNCT = {"，": ",", "。": ".", "？": "?", "！": "!", "……": "…", "、": ","}
 TONES = {**{c: 1 for c in "āēīōūǖ"}, **{c: 2 for c in "áéíóúǘ"}, **{c: 3 for c in "ǎěǐǒǔǚ"}, **{c: 4 for c in "àèìòùǜ"}}
@@ -54,16 +62,16 @@ def segmentable(word):
     """True if the word can be cut into HSK 1 words (e.g. 什么时候 = 什么 + 时候)."""
     if not word: return True
     for i in range(len(word), 0, -1):
-        if word[:i] in HSK1 and segmentable(word[i:]): return True
+        if word[:i] in ALLOWED and segmentable(word[i:]): return True
     return False
 
 def check_word(hz, unit_id):
-    if hz in HSK1 or hz in C.NAMES or set(hz) <= NUM_CHARS or segmentable(hz):
+    if hz in ALLOWED or hz in C.NAMES or set(hz) <= NUM_CHARS or segmentable(hz):
         return
     if hz in C.EXTRA_WORDS:
-        used_extras.setdefault(unit_id, set()).add(hz)
+        used_extras.setdefault(f"{LV['key']}/{unit_id}", set()).add(hz)
         return
-    warnings.append(f"[{unit_id}] not HSK 1 and not declared: {hz}")
+    warnings.append(f"[{LV['key']}/{unit_id}] not in {LV['label']} and not declared: {hz}")
 
 def zh_text(tokens, for_audio=False):
     parts = []
@@ -85,10 +93,10 @@ def pinyin_line(tokens):
             elif words: words[-1] += PUNCT.get(hz, hz)
             continue
         # word groups written as two pinyin words: 你好 → nǐ hǎo, 打电话 → dǎ diànhuà
-        split_at = {"你好": 1, "您好": 1, "打电话": 1, "没问题": 1, "吃饭": 0}.get(hz, 0)
+        split_at = {"你好": {1}, "您好": {1}, "打电话": {1}, "没问题": {1}, "不好意思": {1, 2}, "有意思": {1}}.get(hz, set())
         w = syls[0]
         for k, s in enumerate(syls[1:], start=1):
-            if k == split_at: w += " " + s; continue
+            if k in split_at: w += " " + s; continue
             w += ("'" + s) if s[:1] in "aoeāáǎàōóǒòēéěè" else s
         words.append(w)
     line = " ".join(words)
@@ -143,7 +151,9 @@ def word_row(hz, py, en, extra=False):
     shown = " ".join(pinyin_line([("x", c.split("."))]) for c in py.split(" "))
     if not py[0].isupper(): shown = shown.lower()
     a = audio(hz, "zh"); ae = audio(en, "en")
-    tag = '<span class="tag">Business+</span>' if extra else ""
+    tag = ""
+    if extra:
+        tag = '<span class="tag hsk2">HSK 2</span>' if (LV["key"] == "hsk1" and hz in HSK2) else '<span class="tag">Business+</span>'
     return f'''<tr><td class="w-zh"><div class="zh" lang="zh-CN">{ruby(tokens)}</div></td><td class="w-py">{esc(shown)}</td>
       <td class="w-en">{esc(en)} {tag}</td><td><div class="btns row"><button class="play" data-src="{a}">▶ 中</button><button class="play en" data-src="{ae}">▶ EN</button></div></td></tr>'''
 
@@ -185,19 +195,22 @@ def nav_prev_next(items, i):
     return f'<nav class="pn">{prev}{nxt}</nav>'
 
 # ------------------------------------------------------------------ pages
-ORDER = [(l["id"], f'{l["num"]} {l["title"]}') for l in C.PINYIN_LESSONS] + [("chart", "Pinyin chart")] + \
-        [(u["id"], f'Unit {u["num"]} {u["title"]}') for u in C.UNITS]
 
 def build_pinyin_lesson(L, idx):
-    b = [f'<p class="crumb"><a href="index.html">HSK 1</a> · Stage 1 · Pronunciation</p>',
+    b = [f'<p class="crumb"><a href="index.html">{LV["label"]}</a> · Stage 1 · Pronunciation</p>',
          f'<h1><small>{L["num"]}</small> {esc(L["title"])} <span class="zh-title">{L["title_zh"]}</span></h1>',
          f'<p class="lead">{L["intro"]}</p>', LEGEND]
     if "drills" in L:
         b.append('<h2>Tone drills · 声调练习 <small>tap each syllable</small></h2><div class="drills">')
         for row in L["drills"]:
-            b.append('<div class="drill">' + "".join(
-                f'<button class="play syl t{tone(py)}" data-src="{audio(ch, "zh")}"><b>{py}</b><span lang="zh-CN">{ch}</span></button>'
-                for ch, py in row) + '</div>')
+            label, row = row if isinstance(row, tuple) else ("", row)
+            cells = []
+            for ch, py in row:
+                syls = py.split(".")
+                pys = "".join(f'<b class="t{tone(x)}">{x}</b>' for x in syls)
+                cells.append(f'<button class="play syl" data-src="{audio(ch, "zh")}"><span class="pys">{pys}</span><span lang="zh-CN">{ch}</span></button>')
+            lab = f'<span class="dlabel">{esc(label)}</span>' if label else ""
+            b.append(f'<div class="drill">{lab}{"".join(cells)}</div>')
         b.append('</div><h2>Tone change rules · 变调</h2><ul class="rules">' + "".join(f"<li>{r}</li>" for r in L["rules"]) + "</ul>")
     if "groups" in L:
         for g in L["groups"]:
@@ -213,10 +226,10 @@ def build_pinyin_lesson(L, idx):
         b += [sentence(s, L["id"], prefix=f'<span class="who who-{w}">{w}</span>') for w, s in L["dialogue"]]
         b.append("</div>")
     b.append(nav_prev_next(ORDER, idx))
-    return page(f'{L["num"]} {L["title"]}', "\n".join(b), active="hsk1")
+    return page(f'{L["num"]} {L["title"]}', "\n".join(b), active=LV["key"])
 
 def build_chart(idx):
-    b = ['<p class="crumb"><a href="index.html">HSK 1</a> · Stage 1 · Pronunciation</p>',
+    b = [f'<p class="crumb"><a href="index.html">{LV["label"]}</a> · Stage 1 · Pronunciation</p>',
          '<h1><small>P5</small> Pinyin chart <span class="zh-title">拼音表</span></h1>',
          '<p class="lead">Every pinyin sound with one example. Tap to listen, then repeat out loud. '
          'Initials in the same colour band are pronounced in the same place in the mouth.</p>',
@@ -237,11 +250,11 @@ def build_chart(idx):
       <li>An apostrophe separates syllables that start with a, o, e: nǚ'ér, Xī'ān.</li>
     </ul>''')
     b.append(nav_prev_next(ORDER, idx))
-    return page("Pinyin chart", "\n".join(b), active="hsk1")
+    return page("Pinyin chart", "\n".join(b), active=LV["key"])
 
 def build_unit(U, idx):
     uid = U["id"]
-    b = [f'<p class="crumb"><a href="index.html">HSK 1</a> · Stage 2 · Business Chinese</p>',
+    b = [f'<p class="crumb"><a href="index.html">{LV["label"]}</a> · Stage 2 · Business Chinese</p>',
          f'<h1><small>Unit {U["num"]}</small> {esc(U["title"])} <span class="zh-title">{U["title_zh"]}</span></h1>',
          '<div class="goals"><b>You will be able to · 学完以后你能：</b><ul>' + "".join(f"<li>{esc(g)}</li>" for g in U["goals"]) + "</ul></div>",
          LEGEND]
@@ -253,14 +266,14 @@ def build_unit(U, idx):
     dl = [sentence(s, uid, prefix=f'<span class="who who-{w}">{w}</span>') for w, s in U["dialogue"]["lines"]]
     pr = [sentence(s, uid) for s in (U["pron"]["items"] if U["pron"] else [])]
     pc = [sentence(s, uid, prefix=f'<span class="qn">{i+1}</span>', practice=True) for i, s in enumerate(U["practice"])]
-    extras = list(dict.fromkeys(U["extras"] + sorted(used_extras.get(uid, set()) - set(U["extras"]))))
+    extras = list(dict.fromkeys(U["extras"] + sorted(used_extras.get(f"{LV['key']}/{uid}", set()) - set(U["extras"]))))
 
     step = 1
     if U["words"] or extras:
         b.append(f'<h2><span class="step">{step}</span> Words · 生词</h2><table class="words">')
         b += [word_row(hz, py, en) for hz, py, en in U["words"]]
         b += [word_row(hz, C.EXTRA_WORDS[hz][0], C.EXTRA_WORDS[hz][1], extra=True) for hz in extras]
-        b.append('</table><p class="small"><span class="tag">Business+</span> = useful business word, not on the HSK 1 list (you will meet it again in HSK 2-4).</p>')
+        b.append('</table><p class="small"><span class="tag">Business+</span> = useful business word, not on the {LV["label"]} list (you will meet it again later).</p>')
         step += 1
     if pat_html:
         b.append(f'<h2><span class="step">{step}</span> Sentence patterns · 句型</h2>' + "".join(pat_html)); step += 1
@@ -273,57 +286,74 @@ def build_unit(U, idx):
     b.append(f'<h2><span class="step">{step}</span> Business culture · 商务文化</h2><div class="culture"><p lang="en">{en_c}</p><p lang="zh-CN">{zh_c}</p></div>'); step += 1
     b.append(f'<h2><span class="step">{step}</span> Your turn · 练习</h2><p class="small">Say it in Chinese first, then open the answer and listen. '
              'Chinese speakers: hide 汉字 and say it in English. · 中文母语者：隐藏汉字，用英语说。</p>' + "".join(pc))
-    b.append('''<div class="hellotalk"><b>HelloTalk task · 语伴练习</b><br>Record the dialogue as a voice message, post it in Moments with
-      <i>“HSK 1 Business Chinese - please correct my pronunciation”</i>, and ask a partner to read the other role.</div>''')
+    b.append(f'''<div class="hellotalk"><b>HelloTalk task · 语伴练习</b><br>Record the dialogue as a voice message, post it in Moments with
+      <i>“{LV["label"]} Business Chinese - please correct my pronunciation”</i>, and ask a partner to read the other role.</div>''')
     b.append(nav_prev_next(ORDER, idx))
-    return page(f'Unit {U["num"]} {U["title"]}', "\n".join(b), active="hsk1")
+    return page(f'Unit {U["num"]} {U["title"]}', "\n".join(b), active=LV["key"])
 
-def build_hsk1_index():
-    rows = []
-    for l in C.PINYIN_LESSONS:
-        rows.append(f'<a class="lesson" href="{l["id"]}.html"><b>{l["num"]}</b><span>{esc(l["title"])}<br><small>{l["title_zh"]}</small></span></a>')
-    rows.append('<a class="lesson" href="chart.html"><b>P5</b><span>Pinyin chart<br><small>拼音表</small></span></a>')
+def level_order():
+    order = [(l["id"], f'{l["num"]} {l["title"]}') for l in C.PINYIN_LESSONS]
+    if LV["key"] == "hsk1": order.append(("chart", "Pinyin chart"))
+    return order + [(u["id"], f'Unit {u["num"]} {u["title"]}') for u in C.UNITS]
+
+def build_level_index():
+    rows = [f'<a class="lesson" href="{l["id"]}.html"><b>{l["num"]}</b><span>{esc(l["title"])}<br><small>{l["title_zh"]}</small></span></a>' for l in C.PINYIN_LESSONS]
+    if LV["key"] == "hsk1":
+        rows.append('<a class="lesson" href="chart.html"><b>P5</b><span>Pinyin chart<br><small>拼音表</small></span></a>')
+        title_zh, lead, s1 = "商务汉语一级", ("Two stages, from the very first sound to your first real business conversation. Work through them in order. "
+            "All core words come from the <b>new HSK 1 list (300 words, 2025 syllabus)</b>; useful extra business words are marked "
+            '<span class="tag">Business+</span>, and words you will officially learn in HSK 2 are marked <span class="tag hsk2">HSK 2</span>.'), \
+            "Tones, every initial and final, with everyday and business sentences."
+    else:
+        title_zh, lead, s1 = C.LEVEL["title_zh"], C.LEVEL["lead"], "Tone pairs, neutral tone, 儿 and sentence rhythm."
     units = "".join(f'<a class="lesson unit" href="{u["id"]}.html"><b>{u["num"]}</b><span>{esc(u["title"])}<br><small>{u["title_zh"]}</small></span></a>' for u in C.UNITS)
-    body = f'''<h1>HSK 1 · Business Chinese <span class="zh-title">商务汉语一级</span></h1>
-<p class="lead">Two stages, from the very first sound to your first real business conversation. Work through them in order.
-All core words come from the <b>new HSK 1 list (300 words, 2025 syllabus)</b>; a few extra business words are marked <span class="tag">Business+</span>.</p>
-<h2><span class="step">1</span> Stage 1 · Pronunciation · 发音</h2><p>Tones, every initial and final, with everyday and business sentences.</p>
+    pdf = f"../print/{LV['label'].replace(' ', '')}-business-chinese.pdf"
+    extras = f'''<a class="lesson" href="words.html"><b>词</b><span>All course words<br><small>生词表</small></span></a>
+<a class="lesson" href="{pdf}"><b>PDF</b><span>Whole course (print)<br><small>打印版</small></span></a>'''
+    if LV["key"] == "hsk1":
+        extras += '''<a class="lesson" href="../print/HSK1-pinyin-cards.pdf"><b>PDF</b><span>Pinyin cards (print)<br><small>打印卡片</small></span></a>
+<a class="lesson" href="../cards/HSK1-pinyin-01.png"><b>PNG</b><span>HelloTalk image cards<br><small>图片卡片</small></span></a>'''
+    nxt = '<p><a class="cta" href="../hsk2/index.html">Finished? Go on to HSK 2 →</a></p>' if LV["key"] == "hsk1" else '<p><a class="cta" href="../hsk1/index.html">← Review HSK 1</a></p>'
+    body = f'''<h1>{LV["label"]} · Business Chinese <span class="zh-title">{title_zh}</span></h1>
+<p class="lead">{lead}</p>
+<h2><span class="step">1</span> Stage 1 · Pronunciation · 发音</h2><p>{s1}</p>
 <div class="lessons">{"".join(rows)}</div>
-<h2><span class="step">2</span> Stage 2 · Business situations · 商务场景</h2><p>Each unit: words → patterns → dialogue → pronunciation → business culture → practice.</p>
+<h2><span class="step">2</span> Stage 2 · Business situations · 商务场景</h2><p>Each unit: words → patterns → dialogue → pronunciation → business culture → practice. One unit a day is a good pace.</p>
 <div class="lessons">{units}</div>
 <h2><span class="step">3</span> Extras</h2>
-<div class="lessons"><a class="lesson" href="words.html"><b>词</b><span>All course words<br><small>生词表</small></span></a>
-<a class="lesson" href="../print/HSK1-pinyin-cards.pdf"><b>PDF</b><span>Pinyin cards (print)<br><small>打印卡片</small></span></a>
-<a class="lesson" href="../cards/HSK1-pinyin-01.png"><b>PNG</b><span>HelloTalk image cards<br><small>图片卡片</small></span></a></div>'''
-    return page("HSK 1", body, active="hsk1")
+<div class="lessons">{extras}</div>
+{nxt}'''
+    return page(LV["label"], body, active=LV["key"])
 
 def build_words():
-    b = ['<h1>HSK 1 course words <span class="zh-title">生词表</span></h1>', LEGEND, '<table class="words">']
+    b = [f'<h1>{LV["label"]} course words <span class="zh-title">生词表</span></h1>', LEGEND, '<table class="words">']
     for U in C.UNITS:
         if not U["words"]: continue
         b.append(f'<tr class="sep"><th colspan="4">Unit {U["num"]} · {esc(U["title"])} {U["title_zh"]}</th></tr>')
         b += [word_row(hz, py, en) for hz, py, en in U["words"]]
-    b.append('<tr class="sep"><th colspan="4">Business+ words (beyond HSK 1)</th></tr>')
-    b += [word_row(hz, py, en, extra=True) for hz, (py, en) in C.EXTRA_WORDS.items()]
+    used = sorted({w for U in C.UNITS for w in U["extras"]} | set().union(*[used_extras.get(f"{LV['key']}/{U['id']}", set()) for U in C.UNITS]))
+    b.append(f'<tr class="sep"><th colspan="4">Extra words used in {LV["label"]} (beyond the official list)</th></tr>')
+    b += [word_row(hz, *C.EXTRA_WORDS[hz], extra=True) for hz in used if hz in C.EXTRA_WORDS]
     b.append("</table>")
-    return page("Course words", "\n".join(b), active="hsk1")
+    return page("Course words", "\n".join(b), active=LV["key"])
 
 def build_home():
     body = '''<section class="hero">
 <p class="kicker">Free course · 免费课程</p>
 <h1>Business Chinese<br><span>商务汉语 · from zero</span></h1>
 <p class="lead">Learn to speak Chinese for work, step by step: first every pinyin sound, then real business situations —
-meeting clients, phone calls, prices, meals and business trips. Every sentence has <b>Chinese characters, colour-coded pinyin,
+meeting clients, phone calls, prices, orders, factory visits, deliveries and business trips. Every sentence has <b>Chinese characters, colour-coded pinyin,
 English and audio</b>.</p>
 <p class="lead" lang="zh-CN">也适合学英语的中国朋友：每句话都有英文和英文录音。可以隐藏汉字，用英语练习。</p>
 <a class="cta" href="hsk1/index.html">Start HSK 1 →</a>
 </section>
 <div class="levels">
-  <a class="level" href="hsk1/index.html"><b>HSK 1</b><span>Ready · 已完成</span><p>Pronunciation + 10 business units</p></a>
-  <a class="level soon" href="hsk2/index.html"><b>HSK 2</b><span>Coming next · 即将推出</span><p>Meetings, orders, offers, schedules</p></a>
+  <a class="level" href="hsk1/index.html"><b>HSK 1</b><span>Ready · 已完成</span><p>Pinyin from zero + 10 business units: meeting people, phone calls, prices, meals, trips</p></a>
+  <a class="level" href="hsk2/index.html"><b>HSK 2</b><span>Ready · 已完成</span><p>Tone pairs + 10 business units: appointments, factory visits, orders, delivery, comparing offers, gifts</p></a>
 </div>
 <h2>How to use · 使用方法</h2>
 <ol class="rules">
+<li>Go in order: HSK 1 Stage 1 → Stage 2 → HSK 2. One unit a day is enough.</li>
 <li>Tap <b>▶ 中</b> to hear Chinese, <b>▶ EN</b> for English. <b>🐢</b> slows the audio down.</li>
 <li>Use the buttons at the top to hide <b>拼音</b>, <b>EN</b> or <b>汉字</b> and test yourself.</li>
 <li>Pinyin colours show the tone: <span class="t1">red 1st</span> · <span class="t2">orange 2nd</span> · <span class="t3">green 3rd</span> · <span class="t4">blue 4th</span> · <span class="t0">grey neutral</span>.</li>
@@ -331,28 +361,30 @@ English and audio</b>.</p>
 </ol>'''
     return page("Home", body, depth=0)
 
-def build_hsk2():
-    body = '''<h1>HSK 2 · Business Chinese <span class="zh-title">商务汉语二级</span></h1>
-<p class="lead">Coming next. HSK 2 adds 200 new words (500 in total). Planned units:</p>
-<ol class="rules"><li>Introducing your company and products</li><li>Making and changing appointments</li><li>Visiting a factory</li>
-<li>Placing an order: quantity, colour, size</li><li>Delivery dates and shipping</li><li>Comparing offers</li>
-<li>Hotel check-in and business travel problems</li><li>Gifts and invitations</li><li>Simple emails and WeChat messages</li><li>Review: closing a small deal</li></ol>
-<p><a class="cta" href="../hsk1/index.html">← Back to HSK 1</a></p>'''
-    return page("HSK 2", body, active="hsk2")
 
+def build_level(key):
+    global C, LV, ALLOWED, ORDER
+    C = content_hsk1 if key == "hsk1" else content_hsk2
+    LV = {"key": key, "label": "HSK 1" if key == "hsk1" else "HSK 2"}
+    ALLOWED = HSK1 if key == "hsk1" else HSK1 | HSK2
+    ORDER = level_order()
+    out = {}
+    for i, L in enumerate(C.PINYIN_LESSONS):
+        out[f'{key}/{L["id"]}.html'] = build_pinyin_lesson(L, i)
+    first_unit = len(C.PINYIN_LESSONS)
+    if key == "hsk1":
+        out["hsk1/chart.html"] = build_chart(first_unit); first_unit += 1
+    for _ in range(2):   # twice, so extras found in dialogues appear in the word table
+        for j, U in enumerate(C.UNITS):
+            out[f'{key}/{U["id"]}.html'] = build_unit(U, first_unit + j)
+    out[f"{key}/index.html"] = build_level_index()
+    out[f"{key}/words.html"] = build_words()
+    return out
 
 def main():
     out = {}
-    for i, L in enumerate(C.PINYIN_LESSONS):
-        out[f'hsk1/{L["id"]}.html'] = build_pinyin_lesson(L, i)
-    out["hsk1/chart.html"] = build_chart(len(C.PINYIN_LESSONS))
-    # units: build twice so extras found in dialogues appear in the word table
-    for _ in range(2):
-        for j, U in enumerate(C.UNITS):
-            out[f'hsk1/{U["id"]}.html'] = build_unit(U, len(C.PINYIN_LESSONS) + 1 + j)
-    out["hsk1/index.html"] = build_hsk1_index()
-    out["hsk1/words.html"] = build_words()
-    out["hsk2/index.html"] = build_hsk2()
+    out.update(build_level("hsk1"))
+    out.update(build_level("hsk2"))
     out["index.html"] = build_home()
     for rel, text in out.items():
         p = ROOT / rel; p.parent.mkdir(parents=True, exist_ok=True); p.write_text(text, encoding="utf-8")

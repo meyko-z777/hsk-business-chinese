@@ -3443,20 +3443,2672 @@
   "text": "Tonight dinner is on me. (polite)",
   "lang": "en"
  },
+ "audio/zh/b748061f5a2c.mp3": {
+  "text": "咖啡",
+  "lang": "zh"
+ },
+ "audio/zh/e232a9362454.mp3": {
+  "text": "开始",
+  "lang": "zh"
+ },
+ "audio/zh/8f5dade95dad.mp3": {
+  "text": "车站",
+  "lang": "zh"
+ },
+ "audio/zh/42c824a92764.mp3": {
+  "text": "学习",
+  "lang": "zh"
+ },
+ "audio/zh/cef4b43f68b2.mp3": {
+  "text": "同学",
+  "lang": "zh"
+ },
+ "audio/zh/eab416ceaca9.mp3": {
+  "text": "没有",
+  "lang": "zh"
+ },
+ "audio/zh/2ae4ef50263d.mp3": {
+  "text": "苹果",
+  "lang": "zh"
+ },
+ "audio/zh/83671be9ff9d.mp3": {
+  "text": "颜色",
+  "lang": "zh"
+ },
+ "audio/zh/04639fbd483f.mp3": {
+  "text": "旅游",
+  "lang": "zh"
+ },
+ "audio/zh/ca4e67908065.mp3": {
+  "text": "女儿",
+  "lang": "zh"
+ },
+ "audio/zh/fee961e99a9f.mp3": {
+  "text": "你好",
+  "lang": "zh"
+ },
+ "audio/zh/d73345c343f7.mp3": {
+  "text": "手表",
+  "lang": "zh"
+ },
+ "audio/zh/47883cf88139.mp3": {
+  "text": "考试",
+  "lang": "zh"
+ },
+ "audio/zh/a070e5673216.mp3": {
+  "text": "网上",
+  "lang": "zh"
+ },
+ "audio/zh/da0679e87a1f.mp3": {
+  "text": "面包",
+  "lang": "zh"
+ },
+ "audio/zh/c60a680dbd10.mp3": {
+  "text": "上学",
+  "lang": "zh"
+ },
+ "audio/zh/924bfc93b2ed.mp3": {
+  "text": "地铁",
+  "lang": "zh"
+ },
+ "audio/zh/63bc2e895752.mp3": {
+  "text": "介绍",
+  "lang": "zh"
+ },
+ "audio/zh/ea15133d841b.mp3": {
+  "text": "谢谢",
+  "lang": "zh"
+ },
+ "audio/zh/e2764489bbed.mp3": {
+  "text": "朋友",
+  "lang": "zh"
+ },
+ "audio/zh/4647307ac9d9.mp3": {
+  "text": "我们公司在北京。",
+  "lang": "zh"
+ },
+ "audio/en/115e753717ab.mp3": {
+  "text": "Our company is in Beijing.",
+  "lang": "en"
+ },
+ "audio/zh/5aac1bdb3288.mp3": {
+  "text": "我来介绍一下。",
+  "lang": "zh"
+ },
+ "audio/en/10cf6b8f1ea2.mp3": {
+  "text": "Let me introduce (someone / something).",
+  "lang": "en"
+ },
+ "audio/zh/45f7ccde4b18.mp3": {
+  "text": "会议几点开始？",
+  "lang": "zh"
+ },
+ "audio/en/83f488a5d858.mp3": {
+  "text": "What time does the meeting start?",
+  "lang": "en"
+ },
+ "audio/zh/b493f9845c10.mp3": {
+  "text": "我坐地铁去机场。",
+  "lang": "zh"
+ },
+ "audio/en/3095cb7e681e.mp3": {
+  "text": "I'm taking the subway to the airport.",
+  "lang": "en"
+ },
+ "audio/zh/7af81f5f2c58.mp3": {
+  "text": "你的手表很漂亮。",
+  "lang": "zh"
+ },
+ "audio/en/b7b288570729.mp3": {
+  "text": "Your watch is very nice.",
+  "lang": "en"
+ },
+ "audio/zh/9f392c4eea0c.mp3": {
+  "text": "我们没有问题。",
+  "lang": "zh"
+ },
+ "audio/en/bdfaee2deb51.mp3": {
+  "text": "We have no problem.",
+  "lang": "en"
+ },
+ "audio/zh/a2a71b980877.mp3": {
+  "text": "了",
+  "lang": "zh"
+ },
+ "audio/zh/3578b1a339f1.mp3": {
+  "text": "的",
+  "lang": "zh"
+ },
+ "audio/zh/cff09f6ab7ea.mp3": {
+  "text": "得",
+  "lang": "zh"
+ },
+ "audio/zh/b84061b5431b.mp3": {
+  "text": "着",
+  "lang": "zh"
+ },
+ "audio/zh/2b478124fec2.mp3": {
+  "text": "过",
+  "lang": "zh"
+ },
+ "audio/zh/adb0fc7bdaf6.mp3": {
+  "text": "看看",
+  "lang": "zh"
+ },
+ "audio/zh/49ce294442bc.mp3": {
+  "text": "说说",
+  "lang": "zh"
+ },
+ "audio/zh/6562c65d5b46.mp3": {
+  "text": "想想",
+  "lang": "zh"
+ },
+ "audio/zh/af075490c3b9.mp3": {
+  "text": "一会儿",
+  "lang": "zh"
+ },
+ "audio/zh/b9db467a51c3.mp3": {
+  "text": "这儿",
+  "lang": "zh"
+ },
+ "audio/zh/f34e1c3c782a.mp3": {
+  "text": "请等一会儿。",
+  "lang": "zh"
+ },
+ "audio/zh/76770b30566d.mp3": {
+  "text": "你说得很好！",
+  "lang": "zh"
+ },
+ "audio/en/42237a50f05c.mp3": {
+  "text": "You speak very well!",
+  "lang": "en"
+ },
+ "audio/zh/7ee02100b9fb.mp3": {
+  "text": "他已经回来了。",
+  "lang": "zh"
+ },
+ "audio/en/d9254a2933df.mp3": {
+  "text": "He's already back.",
+  "lang": "en"
+ },
+ "audio/zh/cc0a77b34ce7.mp3": {
+  "text": "你去过中国吗？",
+  "lang": "zh"
+ },
+ "audio/en/8e5d34da49e2.mp3": {
+  "text": "Have you been to China?",
+  "lang": "en"
+ },
+ "audio/zh/0c9f6c9304d3.mp3": {
+  "text": "门开着。",
+  "lang": "zh"
+ },
+ "audio/en/8681ea36d897.mp3": {
+  "text": "The door is open.",
+  "lang": "en"
+ },
+ "audio/zh/20f301ce0cff.mp3": {
+  "text": "我看看。",
+  "lang": "zh"
+ },
+ "audio/en/e382ecaf1cff.mp3": {
+  "text": "Let me have a look.",
+  "lang": "en"
+ },
+ "audio/zh/4f48c87987f4.mp3": {
+  "text": "你在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/d4a269eeca8e.mp3": {
+  "text": "Where are you?",
+  "lang": "en"
+ },
+ "audio/zh/e652abb31771.mp3": {
+  "text": "您贵姓？",
+  "lang": "zh"
+ },
+ "audio/en/eaa7c9b63160.mp3": {
+  "text": "May I ask your surname?",
+  "lang": "en"
+ },
+ "audio/zh/e82859a33967.mp3": {
+  "text": "我姓阮，叫阮玲。",
+  "lang": "zh"
+ },
+ "audio/en/3ddf10c6b6ac.mp3": {
+  "text": "My surname is Nguyen, my name is Nguyen Linh.",
+  "lang": "en"
+ },
+ "audio/zh/2f3af94b2ba4.mp3": {
+  "text": "我来介绍一下，这位是王经理。",
+  "lang": "zh"
+ },
+ "audio/en/37b22a01142a.mp3": {
+  "text": "Let me introduce: this is Manager Wang.",
+  "lang": "en"
+ },
+ "audio/zh/af4a036193ed.mp3": {
+  "text": "这是我们最好的产品。",
+  "lang": "zh"
+ },
+ "audio/en/70323e4fa75d.mp3": {
+  "text": "This is our best product.",
+  "lang": "en"
+ },
+ "audio/zh/914ebc52586f.mp3": {
+  "text": "我在这家公司已经工作五年了。",
+  "lang": "zh"
+ },
+ "audio/en/9d9142fc4d8f.mp3": {
+  "text": "I've already worked at this company for five years.",
+  "lang": "en"
+ },
+ "audio/zh/62df2e5d859a.mp3": {
+  "text": "您好！请问，您贵姓？",
+  "lang": "zh"
+ },
+ "audio/en/44c1f861da44.mp3": {
+  "text": "Hello! May I ask your surname?",
+  "lang": "en"
+ },
+ "audio/zh/21bee58dfee3.mp3": {
+  "text": "我姓张，叫张文。这是我的名片。",
+  "lang": "zh"
+ },
+ "audio/en/52aba2694c2e.mp3": {
+  "text": "My surname is Zhang, I'm Zhang Wen. Here is my card.",
+  "lang": "en"
+ },
+ "audio/zh/925cacb28725.mp3": {
+  "text": "张先生，我来介绍一下我们公司。",
+  "lang": "zh"
+ },
+ "audio/en/dc8ffe6a2429.mp3": {
+  "text": "Mr. Zhang, let me introduce our company.",
+  "lang": "en"
+ },
+ "audio/zh/34f2d8ec40dd.mp3": {
+  "text": "好啊。",
+  "lang": "zh"
+ },
+ "audio/en/9f28933bcc1c.mp3": {
+  "text": "Sure.",
+  "lang": "en"
+ },
+ "audio/zh/4c7b0a12bd4e.mp3": {
+  "text": "我们公司在河内，已经十年了。我们最好的产品是书包。",
+  "lang": "zh"
+ },
+ "audio/en/6dbb9469d9c3.mp3": {
+  "text": "Our company is in Hanoi and is ten years old. Our best product is school bags.",
+  "lang": "en"
+ },
+ "audio/zh/a9853c5c8110.mp3": {
+  "text": "你们的客户都是越南人吗？",
+  "lang": "zh"
+ },
+ "audio/en/e3a1ce501fb9.mp3": {
+  "text": "Are all your clients Vietnamese?",
+  "lang": "en"
+ },
+ "audio/zh/9ea24a52e22a.mp3": {
+  "text": "不都是。我们也有很多外国客户，我经常出国。",
+  "lang": "zh"
+ },
+ "audio/en/042ed911eebf.mp3": {
+  "text": "Not all. We also have many foreign clients; I often travel abroad.",
+  "lang": "en"
+ },
+ "audio/zh/924ffff19ee4.mp3": {
+  "text": "你们的书包有什么颜色？",
+  "lang": "zh"
+ },
+ "audio/en/26b36aa1880a.mp3": {
+  "text": "What colours do your school bags come in?",
+  "lang": "en"
+ },
+ "audio/zh/b818efbbbeac.mp3": {
+  "text": "有白色、红色、绿色和黑色。",
+  "lang": "zh"
+ },
+ "audio/en/77de42eae636.mp3": {
+  "text": "White, red, green and black.",
+  "lang": "en"
+ },
+ "audio/zh/27c0c4072051.mp3": {
+  "text": "很有意思。",
+  "lang": "zh"
+ },
+ "audio/en/9908c5360e56.mp3": {
+  "text": "Very interesting.",
+  "lang": "en"
+ },
+ "audio/zh/30eead2ae694.mp3": {
+  "text": "我已经介绍了。",
+  "lang": "zh"
+ },
+ "audio/en/f2fc208244ba.mp3": {
+  "text": "I've already introduced it.",
+  "lang": "en"
+ },
+ "audio/en/ab0eb1dcd44e.mp3": {
+  "text": "Let me introduce (him / her / it).",
+  "lang": "en"
+ },
+ "audio/zh/89830b017792.mp3": {
+  "text": "这位是张先生。",
+  "lang": "zh"
+ },
+ "audio/en/22918c84d75f.mp3": {
+  "text": "This is Mr. Zhang.",
+  "lang": "en"
+ },
+ "audio/zh/fde8682aa2d6.mp3": {
+  "text": "我们经常出国。",
+  "lang": "zh"
+ },
+ "audio/en/5ece5600cf6a.mp3": {
+  "text": "We often go abroad.",
+  "lang": "en"
+ },
+ "audio/en/67a4b96a1abc.mp3": {
+  "text": "to introduce",
+  "lang": "en"
+ },
+ "audio/zh/284d7837c0b0.mp3": {
+  "text": "姓名",
+  "lang": "zh"
+ },
+ "audio/en/588b78d98da2.mp3": {
+  "text": "full name",
+  "lang": "en"
+ },
+ "audio/zh/ee7336e7853c.mp3": {
+  "text": "位",
+  "lang": "zh"
+ },
+ "audio/en/393d80c836ee.mp3": {
+  "text": "(polite measure word for people)",
+  "lang": "en"
+ },
+ "audio/zh/37e0953e79f7.mp3": {
+  "text": "自己",
+  "lang": "zh"
+ },
+ "audio/en/d518d5ee989f.mp3": {
+  "text": "oneself",
+  "lang": "en"
+ },
+ "audio/zh/3750c8fb68cb.mp3": {
+  "text": "最",
+  "lang": "zh"
+ },
+ "audio/en/c5674206f081.mp3": {
+  "text": "most",
+  "lang": "en"
+ },
+ "audio/zh/1ea77840d8a5.mp3": {
+  "text": "经常",
+  "lang": "zh"
+ },
+ "audio/en/283c5fac7c4b.mp3": {
+  "text": "often",
+  "lang": "en"
+ },
+ "audio/zh/e452d4669054.mp3": {
+  "text": "已经",
+  "lang": "zh"
+ },
+ "audio/en/34a8339ab18a.mp3": {
+  "text": "already",
+  "lang": "en"
+ },
+ "audio/zh/62e55adbd1a5.mp3": {
+  "text": "外国",
+  "lang": "zh"
+ },
+ "audio/en/0a7c2706e7ef.mp3": {
+  "text": "foreign country; foreign",
+  "lang": "en"
+ },
+ "audio/zh/6ee38aa48116.mp3": {
+  "text": "出国",
+  "lang": "zh"
+ },
+ "audio/en/57a78d0733c4.mp3": {
+  "text": "to go abroad",
+  "lang": "en"
+ },
+ "audio/en/15411f150580.mp3": {
+  "text": "colour",
+  "lang": "en"
+ },
+ "audio/zh/ea3b167d4e48.mp3": {
+  "text": "有意思",
+  "lang": "zh"
+ },
+ "audio/en/d5313a2201bc.mp3": {
+  "text": "interesting",
+  "lang": "en"
+ },
+ "audio/zh/f65233f75531.mp3": {
+  "text": "啊",
+  "lang": "zh"
+ },
+ "audio/en/b6f3d4afd7e3.mp3": {
+  "text": "(friendly sentence ending)",
+  "lang": "en"
+ },
+ "audio/zh/bb2c1740fdea.mp3": {
+  "text": "客户",
+  "lang": "zh"
+ },
+ "audio/en/fe24476bf35d.mp3": {
+  "text": "client, customer",
+  "lang": "en"
+ },
+ "audio/zh/c5a57c12ff96.mp3": {
+  "text": "主要",
+  "lang": "zh"
+ },
+ "audio/en/1d26139682f6.mp3": {
+  "text": "main",
+  "lang": "en"
+ },
+ "audio/zh/a2be1e933a47.mp3": {
+  "text": "不好意思，我明天没有时间。",
+  "lang": "zh"
+ },
+ "audio/en/81a3ded235ee.mp3": {
+  "text": "Sorry, I'm not free tomorrow.",
+  "lang": "en"
+ },
+ "audio/zh/799d647860ba.mp3": {
+  "text": "王经理可能下午来。",
+  "lang": "zh"
+ },
+ "audio/en/0a46e5c6501e.mp3": {
+  "text": "Manager Wang will probably come in the afternoon.",
+  "lang": "en"
+ },
+ "audio/zh/0a4cfb893127.mp3": {
+  "text": "我让小李给您打电话。",
+  "lang": "zh"
+ },
+ "audio/en/bc624739b84d.mp3": {
+  "text": "I'll have Xiao Li call you.",
+  "lang": "en"
+ },
+ "audio/zh/b42e2fd6deb0.mp3": {
+  "text": "别忘了，明天上午开会。",
+  "lang": "zh"
+ },
+ "audio/en/b635026a749f.mp3": {
+  "text": "Don't forget, there's a meeting tomorrow morning.",
+  "lang": "en"
+ },
+ "audio/zh/d2affca6124f.mp3": {
+  "text": "记得带样品。",
+  "lang": "zh"
+ },
+ "audio/en/6b16b90af28c.mp3": {
+  "text": "Remember to bring the samples.",
+  "lang": "en"
+ },
+ "audio/zh/300af07d0294.mp3": {
+  "text": "喂，张先生，您好！不好意思，星期三下午我可能没有时间。",
+  "lang": "zh"
+ },
+ "audio/en/94c36efa8093.mp3": {
+  "text": "Hello, Mr. Zhang! I'm sorry, I may not be free on Wednesday afternoon.",
+  "lang": "en"
+ },
+ "audio/zh/617f84cc4a3d.mp3": {
+  "text": "没关系。你哪天有时间？",
+  "lang": "zh"
+ },
+ "audio/en/662e3e5541ea.mp3": {
+  "text": "No problem. Which day are you free?",
+  "lang": "en"
+ },
+ "audio/zh/48fcb1e3a15a.mp3": {
+  "text": "星期四上午可以吗？",
+  "lang": "zh"
+ },
+ "audio/en/9f179abc0d40.mp3": {
+  "text": "Is Thursday morning OK?",
+  "lang": "en"
+ },
+ "audio/zh/282f272a71ae.mp3": {
+  "text": "星期四上午我要开会。下午两点怎么样？",
+  "lang": "zh"
+ },
+ "audio/en/cb1c6245a24c.mp3": {
+  "text": "Thursday morning I have a meeting. How about 2 p.m.?",
+  "lang": "en"
+ },
+ "audio/zh/1db0a1770486.mp3": {
+  "text": "好的。下午两点，在你们公司见。",
+  "lang": "zh"
+ },
+ "audio/en/b01ad52b0393.mp3": {
+  "text": "OK. 2 p.m., see you at your company.",
+  "lang": "en"
+ },
+ "audio/zh/079166a40695.mp3": {
+  "text": "好。我让小李准备一下。",
+  "lang": "zh"
+ },
+ "audio/en/154ddbfd1f70.mp3": {
+  "text": "Good. I'll have Xiao Li get things ready.",
+  "lang": "en"
+ },
+ "audio/zh/e2d83017cde4.mp3": {
+  "text": "谢谢！我到了就给您打电话。",
+  "lang": "zh"
+ },
+ "audio/en/e76144d4e265.mp3": {
+  "text": "Thanks! I'll call you as soon as I arrive.",
+  "lang": "en"
+ },
+ "audio/zh/fa6ed56c95e9.mp3": {
+  "text": "好，别忘了带样品。",
+  "lang": "zh"
+ },
+ "audio/en/4bddd53eda6a.mp3": {
+  "text": "Great, don't forget to bring the samples.",
+  "lang": "en"
+ },
+ "audio/zh/1e9e20b033d6.mp3": {
+  "text": "不好意思，请等一会儿。",
+  "lang": "zh"
+ },
+ "audio/en/6989a79fc377.mp3": {
+  "text": "Sorry, please wait a moment.",
+  "lang": "en"
+ },
+ "audio/zh/2f4cef7c0e0f.mp3": {
+  "text": "不好意思，我可能晚一点儿到。",
+  "lang": "zh"
+ },
+ "audio/en/f96d4b86a93e.mp3": {
+  "text": "Sorry, I may arrive a bit late.",
+  "lang": "en"
+ },
+ "audio/zh/35241658324d.mp3": {
+  "text": "请告诉王经理。",
+  "lang": "zh"
+ },
+ "audio/en/dc2e546d89e0.mp3": {
+  "text": "Please tell Manager Wang.",
+  "lang": "en"
+ },
+ "audio/zh/17c2e830ec4c.mp3": {
+  "text": "别忘了。",
+  "lang": "zh"
+ },
+ "audio/en/38c227d2d348.mp3": {
+  "text": "Don't forget.",
+  "lang": "en"
+ },
+ "audio/zh/c5f063925ac4.mp3": {
+  "text": "不好意思",
+  "lang": "zh"
+ },
+ "audio/en/d455755b7e43.mp3": {
+  "text": "sorry; excuse me",
+  "lang": "en"
+ },
+ "audio/zh/367caa9ec69a.mp3": {
+  "text": "可能",
+  "lang": "zh"
+ },
+ "audio/en/13bcaa8a5a65.mp3": {
+  "text": "maybe, possibly",
+  "lang": "en"
+ },
+ "audio/zh/2bb66c035cfd.mp3": {
+  "text": "周",
+  "lang": "zh"
+ },
+ "audio/en/f5877a6a6229.mp3": {
+  "text": "a moment",
+  "lang": "en"
+ },
+ "audio/zh/f3470da450d4.mp3": {
+  "text": "准备",
+  "lang": "zh"
+ },
+ "audio/en/0c67ff2aa24e.mp3": {
+  "text": "to prepare",
+  "lang": "en"
+ },
+ "audio/en/4935a8f319d5.mp3": {
+  "text": "to start",
+  "lang": "en"
+ },
+ "audio/zh/ff8edab67e33.mp3": {
+  "text": "告诉",
+  "lang": "zh"
+ },
+ "audio/en/e229b7c6a68e.mp3": {
+  "text": "to tell",
+  "lang": "en"
+ },
+ "audio/zh/b11fc78c22a2.mp3": {
+  "text": "记得",
+  "lang": "zh"
+ },
+ "audio/en/d597a3899321.mp3": {
+  "text": "to remember",
+  "lang": "en"
+ },
+ "audio/zh/b40cd39657ce.mp3": {
+  "text": "忘",
+  "lang": "zh"
+ },
+ "audio/en/f377ff8577fc.mp3": {
+  "text": "to forget",
+  "lang": "en"
+ },
+ "audio/zh/745b8fc24906.mp3": {
+  "text": "让",
+  "lang": "zh"
+ },
+ "audio/en/ac38d083aa05.mp3": {
+  "text": "to let; to ask (someone to do)",
+  "lang": "en"
+ },
+ "audio/zh/d919598eca8c.mp3": {
+  "text": "别",
+  "lang": "zh"
+ },
+ "audio/en/63dab2d40d7f.mp3": {
+  "text": "don't",
+  "lang": "en"
+ },
+ "audio/zh/094ac475f846.mp3": {
+  "text": "就",
+  "lang": "zh"
+ },
+ "audio/en/bfd20a028221.mp3": {
+  "text": "then; right away",
+  "lang": "en"
+ },
+ "audio/zh/f7f6951c607b.mp3": {
+  "text": "有时",
+  "lang": "zh"
+ },
+ "audio/en/c905f6b8ebc9.mp3": {
+  "text": "sometimes",
+  "lang": "en"
+ },
+ "audio/zh/c4bb93e506e1.mp3": {
+  "text": "会议",
+  "lang": "zh"
+ },
+ "audio/en/7bd3333621eb.mp3": {
+  "text": "meeting",
+  "lang": "en"
+ },
+ "audio/zh/2f8b45f0bf9f.mp3": {
+  "text": "带",
+  "lang": "zh"
+ },
+ "audio/en/453f691dce15.mp3": {
+  "text": "to bring",
+  "lang": "en"
+ },
+ "audio/zh/a458c40faf43.mp3": {
+  "text": "样品",
+  "lang": "zh"
+ },
+ "audio/en/50cd4349a917.mp3": {
+  "text": "sample",
+  "lang": "en"
+ },
+ "audio/zh/ced1fdab75a7.mp3": {
+  "text": "你们公司离地铁站远吗？",
+  "lang": "zh"
+ },
+ "audio/en/758c7ffd6263.mp3": {
+  "text": "Is your company far from the subway station?",
+  "lang": "en"
+ },
+ "audio/zh/528c7ff87f2f.mp3": {
+  "text": "不远，很近。",
+  "lang": "zh"
+ },
+ "audio/en/e97dd7795e8b.mp3": {
+  "text": "Not far, it's very close.",
+  "lang": "en"
+ },
+ "audio/zh/33de937c0fbc.mp3": {
+  "text": "往前走五分钟就到了。",
+  "lang": "zh"
+ },
+ "audio/en/cac9329b69fa.mp3": {
+  "text": "Walk straight for five minutes and you're there.",
+  "lang": "en"
+ },
+ "audio/zh/c264cb25c867.mp3": {
+  "text": "我们公司在商场旁边。",
+  "lang": "zh"
+ },
+ "audio/en/c48dca453e4b.mp3": {
+  "text": "Our company is next to the shopping mall.",
+  "lang": "en"
+ },
+ "audio/zh/30f55ab78381.mp3": {
+  "text": "我们打车去吧。",
+  "lang": "zh"
+ },
+ "audio/en/deda9f22f880.mp3": {
+  "text": "Let's take a taxi.",
+  "lang": "en"
+ },
+ "audio/zh/4bdb986d9837.mp3": {
+  "text": "喂，张先生，我到地铁站了。你们公司离这儿远吗？",
+  "lang": "zh"
+ },
+ "audio/en/1bc094437e7f.mp3": {
+  "text": "Hello, Mr. Zhang, I'm at the subway station. Is your company far from here?",
+  "lang": "en"
+ },
+ "audio/zh/4d417b34a4ef.mp3": {
+  "text": "不远，走路十分钟。",
+  "lang": "zh"
+ },
+ "audio/en/48da2a39178f.mp3": {
+  "text": "Not far, a ten-minute walk.",
+  "lang": "en"
+ },
+ "audio/zh/6134ef425400.mp3": {
+  "text": "我怎么走？",
+  "lang": "zh"
+ },
+ "audio/en/842bb20ecb30.mp3": {
+  "text": "How do I get there?",
+  "lang": "en"
+ },
+ "audio/zh/568eb4846bac.mp3": {
+  "text": "从地铁站出来，往前走，在商场旁边。",
+  "lang": "zh"
+ },
+ "audio/en/31835df1a5f1.mp3": {
+  "text": "Come out of the station, walk straight; it's next to the mall.",
+  "lang": "en"
+ },
+ "audio/zh/aa13d2b55afe.mp3": {
+  "text": "是那个白色的楼吗？",
+  "lang": "zh"
+ },
+ "audio/en/0a01b77bb2c6.mp3": {
+  "text": "Is it that white building?",
+  "lang": "en"
+ },
+ "audio/zh/7c05de1adba6.mp3": {
+  "text": "对！我们在十二层。我在门口等你。",
+  "lang": "zh"
+ },
+ "audio/en/b0b3290f536e.mp3": {
+  "text": "Yes! We're on the 12th floor. I'll wait for you at the entrance.",
+  "lang": "en"
+ },
+ "audio/zh/7c773779d8af.mp3": {
+  "text": "好的，一会儿见！",
+  "lang": "zh"
+ },
+ "audio/en/476a3b15eae8.mp3": {
+  "text": "OK, see you in a moment!",
+  "lang": "en"
+ },
+ "audio/en/a372175dad95.mp3": {
+  "text": "Not far, very near.",
+  "lang": "en"
+ },
+ "audio/zh/6b92972a4ef1.mp3": {
+  "text": "左边，右边。",
+  "lang": "zh"
+ },
+ "audio/en/82cef9d4922f.mp3": {
+  "text": "Left side, right side.",
+  "lang": "en"
+ },
+ "audio/zh/659a04829dea.mp3": {
+  "text": "地铁站离这儿远吗？",
+  "lang": "zh"
+ },
+ "audio/en/cd6ccabcca1e.mp3": {
+  "text": "Is the subway station far from here?",
+  "lang": "en"
+ },
+ "audio/zh/b7d14fd15e2e.mp3": {
+  "text": "往右走。",
+  "lang": "zh"
+ },
+ "audio/en/d94f1b818882.mp3": {
+  "text": "Go to the right.",
+  "lang": "en"
+ },
+ "audio/zh/4d5a5a57db69.mp3": {
+  "text": "我在门口等你。",
+  "lang": "zh"
+ },
+ "audio/en/ac036eafecfb.mp3": {
+  "text": "I'll wait for you at the entrance.",
+  "lang": "en"
+ },
+ "audio/zh/9723404280e2.mp3": {
+  "text": "我们坐公交车去。",
+  "lang": "zh"
+ },
+ "audio/en/2137e090fc35.mp3": {
+  "text": "We'll go by bus.",
+  "lang": "en"
+ },
+ "audio/zh/71103a61d2b1.mp3": {
+  "text": "离",
+  "lang": "zh"
+ },
+ "audio/en/9c86270b5518.mp3": {
+  "text": "(distance) from",
+  "lang": "en"
+ },
+ "audio/zh/349a5e904391.mp3": {
+  "text": "远",
+  "lang": "zh"
+ },
+ "audio/en/1bdb5c03615f.mp3": {
+  "text": "far",
+  "lang": "en"
+ },
+ "audio/zh/a6a6513e263c.mp3": {
+  "text": "近",
+  "lang": "zh"
+ },
+ "audio/en/8d66cd0f5031.mp3": {
+  "text": "near",
+  "lang": "en"
+ },
+ "audio/zh/906ddd045657.mp3": {
+  "text": "旁边",
+  "lang": "zh"
+ },
+ "audio/en/46d6df1b0f2f.mp3": {
+  "text": "next to",
+  "lang": "en"
+ },
+ "audio/zh/d791800b12f7.mp3": {
+  "text": "前面",
+  "lang": "zh"
+ },
+ "audio/en/b997a8e1044a.mp3": {
+  "text": "in front",
+  "lang": "en"
+ },
+ "audio/zh/bad5295ec451.mp3": {
+  "text": "后面",
+  "lang": "zh"
+ },
+ "audio/en/21871579deb9.mp3": {
+  "text": "behind",
+  "lang": "en"
+ },
+ "audio/zh/88106c1a619b.mp3": {
+  "text": "左边",
+  "lang": "zh"
+ },
+ "audio/en/069c1ce5d369.mp3": {
+  "text": "left side",
+  "lang": "en"
+ },
+ "audio/zh/a2681f6146d6.mp3": {
+  "text": "右边",
+  "lang": "zh"
+ },
+ "audio/en/185a90f3d694.mp3": {
+  "text": "right side",
+  "lang": "en"
+ },
+ "audio/zh/4ddaf4f40530.mp3": {
+  "text": "往",
+  "lang": "zh"
+ },
+ "audio/en/3853820f1769.mp3": {
+  "text": "towards",
+  "lang": "en"
+ },
+ "audio/zh/998fbef1b046.mp3": {
+  "text": "走",
+  "lang": "zh"
+ },
+ "audio/en/9d026668da7c.mp3": {
+  "text": "to walk, go",
+  "lang": "en"
+ },
+ "audio/zh/0d3b1b2ebf2d.mp3": {
+  "text": "走路",
+  "lang": "zh"
+ },
+ "audio/en/ea9706b45082.mp3": {
+  "text": "to walk (on foot)",
+  "lang": "en"
+ },
+ "audio/zh/be9ea6199dd4.mp3": {
+  "text": "从",
+  "lang": "zh"
+ },
+ "audio/en/05ac0df480df.mp3": {
+  "text": "from",
+  "lang": "en"
+ },
+ "audio/zh/90b70c11105e.mp3": {
+  "text": "出来",
+  "lang": "zh"
+ },
+ "audio/en/33dccc2ee705.mp3": {
+  "text": "to come out",
+  "lang": "en"
+ },
+ "audio/en/db9745c0522d.mp3": {
+  "text": "subway",
+  "lang": "en"
+ },
+ "audio/zh/7825c027e664.mp3": {
+  "text": "站",
+  "lang": "zh"
+ },
+ "audio/en/d6b245827360.mp3": {
+  "text": "station, stop",
+  "lang": "en"
+ },
+ "audio/zh/4003cbaab34b.mp3": {
+  "text": "打车",
+  "lang": "zh"
+ },
+ "audio/en/e106557984e9.mp3": {
+  "text": "to take a taxi",
+  "lang": "en"
+ },
+ "audio/zh/fe6f4ebc9c9b.mp3": {
+  "text": "公交车",
+  "lang": "zh"
+ },
+ "audio/en/cfe7dbeab4bd.mp3": {
+  "text": "bus",
+  "lang": "en"
+ },
+ "audio/zh/0b3b013a22c2.mp3": {
+  "text": "楼",
+  "lang": "zh"
+ },
+ "audio/en/e823553c74bd.mp3": {
+  "text": "building; floor",
+  "lang": "en"
+ },
+ "audio/zh/c90ae96460f4.mp3": {
+  "text": "门口",
+  "lang": "zh"
+ },
+ "audio/en/aba297d34b81.mp3": {
+  "text": "entrance",
+  "lang": "en"
+ },
+ "audio/zh/b210ac133fae.mp3": {
+  "text": "商场",
+  "lang": "zh"
+ },
+ "audio/en/5e9d8534c7f5.mp3": {
+  "text": "shopping mall",
+  "lang": "en"
+ },
+ "audio/zh/a0453f4783e1.mp3": {
+  "text": "层",
+  "lang": "zh"
+ },
+ "audio/en/30f15964a113.mp3": {
+  "text": "floor (of a building)",
+  "lang": "en"
+ },
+ "audio/zh/0a161593f3c5.mp3": {
+  "text": "请进！请跟我来。",
+  "lang": "zh"
+ },
+ "audio/en/053dfec7557f.mp3": {
+  "text": "Please come in! Please follow me.",
+  "lang": "en"
+ },
+ "audio/zh/9da86c128ec2.mp3": {
+  "text": "我们每天生产一万个书包。",
+  "lang": "zh"
+ },
+ "audio/en/9a0b0bff9a23.mp3": {
+  "text": "We produce 10,000 school bags every day.",
+  "lang": "en"
+ },
+ "audio/zh/235b69184432.mp3": {
+  "text": "工人们正忙着呢。",
+  "lang": "zh"
+ },
+ "audio/en/712e9b9bc8cf.mp3": {
+  "text": "The workers are busy right now.",
+  "lang": "en"
+ },
+ "audio/zh/7c7edb7b0036.mp3": {
+  "text": "你们的工厂这么大！",
+  "lang": "zh"
+ },
+ "audio/en/c9ac0b948d39.mp3": {
+  "text": "Your factory is so big!",
+  "lang": "en"
+ },
+ "audio/zh/f1b3ea2d68da.mp3": {
+  "text": "张先生，欢迎来我们工厂！请进。",
+  "lang": "zh"
+ },
+ "audio/en/bf1af4b5a082.mp3": {
+  "text": "Mr. Zhang, welcome to our factory! Please come in.",
+  "lang": "en"
+ },
+ "audio/zh/1a7d2c6b9806.mp3": {
+  "text": "谢谢！你们的工厂这么大！",
+  "lang": "zh"
+ },
+ "audio/en/c3cc6fae2d33.mp3": {
+  "text": "Thank you! Your factory is so big!",
+  "lang": "en"
+ },
+ "audio/zh/f4df6c8fe881.mp3": {
+  "text": "请跟我来。这些工人正在做书包。",
+  "lang": "zh"
+ },
+ "audio/en/961797664e62.mp3": {
+  "text": "Please follow me. These workers are making school bags.",
+  "lang": "en"
+ },
+ "audio/zh/acc0122ed0e6.mp3": {
+  "text": "你们每天能做多少个？",
+  "lang": "zh"
+ },
+ "audio/en/ec9cdf585ad0.mp3": {
+  "text": "How many can you make every day?",
+  "lang": "en"
+ },
+ "audio/zh/1db7c2167bbb.mp3": {
+  "text": "每天能做一万个。",
+  "lang": "zh"
+ },
+ "audio/en/2e0ba29551d4.mp3": {
+  "text": "Ten thousand a day.",
+  "lang": "en"
+ },
+ "audio/zh/fac201452bb6.mp3": {
+  "text": "这么多！我可以拿一个看看吗？",
+  "lang": "zh"
+ },
+ "audio/en/ea730d816b8b.mp3": {
+  "text": "That many! May I take one and have a look?",
+  "lang": "en"
+ },
+ "audio/zh/039c3dfac180.mp3": {
+  "text": "可以，您看。",
+  "lang": "zh"
+ },
+ "audio/en/a22f178b3fe7.mp3": {
+  "text": "Sure, please look.",
+  "lang": "en"
+ },
+ "audio/zh/61212290663b.mp3": {
+  "text": "很不错。",
+  "lang": "zh"
+ },
+ "audio/en/71fe70e75241.mp3": {
+  "text": "Very nice.",
+  "lang": "en"
+ },
+ "audio/zh/eba5e40f2929.mp3": {
+  "text": "看完了，我们一起去吃饭吧。",
+  "lang": "zh"
+ },
+ "audio/en/7d0cf7d219eb.mp3": {
+  "text": "When we've finished looking, let's go and eat together.",
+  "lang": "en"
+ },
+ "audio/zh/7dcd33b13819.mp3": {
+  "text": "这么快！",
+  "lang": "zh"
+ },
+ "audio/en/ebab5b2707de.mp3": {
+  "text": "So fast!",
+  "lang": "en"
+ },
+ "audio/zh/b378c246b937.mp3": {
+  "text": "一万个。",
+  "lang": "zh"
+ },
+ "audio/en/3cda9b04ab9b.mp3": {
+  "text": "Ten thousand (pieces).",
+  "lang": "en"
+ },
+ "audio/zh/907e88048b9d.mp3": {
+  "text": "请跟我来。",
+  "lang": "zh"
+ },
+ "audio/en/4e36549f7a7a.mp3": {
+  "text": "Please follow me.",
+  "lang": "en"
+ },
+ "audio/zh/b51760e37350.mp3": {
+  "text": "你们每天能做多少？",
+  "lang": "zh"
+ },
+ "audio/en/f79fa8a7701e.mp3": {
+  "text": "How much can you make every day?",
+  "lang": "en"
+ },
+ "audio/zh/61253b9fa909.mp3": {
+  "text": "他们正忙着呢。",
+  "lang": "zh"
+ },
+ "audio/en/24326bd7efab.mp3": {
+  "text": "They are busy right now.",
+  "lang": "en"
+ },
+ "audio/zh/8a8b7796b1d3.mp3": {
+  "text": "我们一起去吧。",
+  "lang": "zh"
+ },
+ "audio/en/780ea2e09aeb.mp3": {
+  "text": "Let's go together.",
+  "lang": "en"
+ },
  "audio/zh/d2be5813dc08.mp3": {
   "text": "进",
   "lang": "zh"
  },
- "audio/en/e8f4fecdb26a.mp3": {
-  "text": "to enter, come in",
+ "audio/en/b5c371059797.mp3": {
+  "text": "to enter",
   "lang": "en"
  },
- "audio/zh/801c799a7bd6.mp3": {
-  "text": "杯",
+ "audio/zh/645c764fd45a.mp3": {
+  "text": "进来",
   "lang": "zh"
  },
- "audio/en/6925c3896d27.mp3": {
-  "text": "cup / glass (measure word)",
+ "audio/en/d0ca88041b97.mp3": {
+  "text": "to come in",
+  "lang": "en"
+ },
+ "audio/zh/c2fe29e7ed77.mp3": {
+  "text": "跟",
+  "lang": "zh"
+ },
+ "audio/en/8659c7a5d5b7.mp3": {
+  "text": "with; to follow",
+  "lang": "en"
+ },
+ "audio/en/95c85420eb4d.mp3": {
+  "text": "(ongoing state)",
+  "lang": "en"
+ },
+ "audio/zh/03f32521df7f.mp3": {
+  "text": "正",
+  "lang": "zh"
+ },
+ "audio/en/2a42bd69a6e2.mp3": {
+  "text": "just (now)",
+  "lang": "en"
+ },
+ "audio/zh/280debe4fd9f.mp3": {
+  "text": "每",
+  "lang": "zh"
+ },
+ "audio/en/8c9723b49bd6.mp3": {
+  "text": "every",
+  "lang": "en"
+ },
+ "audio/zh/395c5368f683.mp3": {
+  "text": "这么",
+  "lang": "zh"
+ },
+ "audio/en/610d6a7af50a.mp3": {
+  "text": "so, this (much)",
+  "lang": "en"
+ },
+ "audio/zh/68aa06d960c6.mp3": {
+  "text": "完",
+  "lang": "zh"
+ },
+ "audio/en/8e481e4578e1.mp3": {
+  "text": "to finish",
+  "lang": "en"
+ },
+ "audio/zh/74f17aeb5d03.mp3": {
+  "text": "拿",
+  "lang": "zh"
+ },
+ "audio/en/3adf052655c2.mp3": {
+  "text": "to take, hold",
+  "lang": "en"
+ },
+ "audio/zh/ffff0da88caa.mp3": {
+  "text": "里面",
+  "lang": "zh"
+ },
+ "audio/en/41cd6d7e1c28.mp3": {
+  "text": "inside",
+  "lang": "en"
+ },
+ "audio/zh/7119120b5fbc.mp3": {
+  "text": "外面",
+  "lang": "zh"
+ },
+ "audio/en/bfdc6ec7e90a.mp3": {
+  "text": "outside",
+  "lang": "en"
+ },
+ "audio/zh/956da1977cdd.mp3": {
+  "text": "快",
+  "lang": "zh"
+ },
+ "audio/en/56c39bd34a35.mp3": {
+  "text": "fast",
+  "lang": "en"
+ },
+ "audio/zh/58c65420d77e.mp3": {
+  "text": "慢",
+  "lang": "zh"
+ },
+ "audio/en/9a7d1b0390a0.mp3": {
+  "text": "slow",
+  "lang": "en"
+ },
+ "audio/zh/96733dfea148.mp3": {
+  "text": "不错",
+  "lang": "zh"
+ },
+ "audio/en/bb55ff83a034.mp3": {
+  "text": "not bad, pretty good",
+  "lang": "en"
+ },
+ "audio/zh/fcbc9cb7d91a.mp3": {
+  "text": "参观",
+  "lang": "zh"
+ },
+ "audio/en/3bfcf8aed2c6.mp3": {
+  "text": "to visit (a place)",
+  "lang": "en"
+ },
+ "audio/zh/1ddcad88917e.mp3": {
+  "text": "工厂",
+  "lang": "zh"
+ },
+ "audio/en/c94371a8d12f.mp3": {
+  "text": "factory",
+  "lang": "en"
+ },
+ "audio/zh/8d8f3c6bc79a.mp3": {
+  "text": "工人",
+  "lang": "zh"
+ },
+ "audio/en/3c6853cce550.mp3": {
+  "text": "worker",
+  "lang": "en"
+ },
+ "audio/zh/9eb8ce2e48b5.mp3": {
+  "text": "生产",
+  "lang": "zh"
+ },
+ "audio/en/76aa58eb3bfc.mp3": {
+  "text": "to produce",
+  "lang": "en"
+ },
+ "audio/zh/b5b46b8aeb6d.mp3": {
+  "text": "您要白色的还是黑色的？",
+  "lang": "zh"
+ },
+ "audio/en/1aee6fb3c6ab.mp3": {
+  "text": "Do you want white ones or black ones?",
+  "lang": "en"
+ },
+ "audio/zh/b3ede2676db4.mp3": {
+  "text": "我要红色的。",
+  "lang": "zh"
+ },
+ "audio/en/fc505f1f6374.mp3": {
+  "text": "I want the red ones.",
+  "lang": "en"
+ },
+ "audio/zh/8d48d6e64211.mp3": {
+  "text": "两万个。",
+  "lang": "zh"
+ },
+ "audio/en/d5318c16a548.mp3": {
+  "text": "20,000 pieces.",
+  "lang": "en"
+ },
+ "audio/zh/3247d39a6f85.mp3": {
+  "text": "一万五千个。",
+  "lang": "zh"
+ },
+ "audio/en/2561aef8d16c.mp3": {
+  "text": "15,000 pieces.",
+  "lang": "en"
+ },
+ "audio/zh/6d7673a12b60.mp3": {
+  "text": "我们会做得很好。",
+  "lang": "zh"
+ },
+ "audio/en/4fef14850408.mp3": {
+  "text": "We will do it very well.",
+  "lang": "en"
+ },
+ "audio/zh/56c1afdf62d4.mp3": {
+  "text": "张先生，这次您要多少个书包？",
+  "lang": "zh"
+ },
+ "audio/en/92f15990980a.mp3": {
+  "text": "Mr. Zhang, how many school bags do you need this time?",
+  "lang": "en"
+ },
+ "audio/zh/e1ba4e6cbd95.mp3": {
+  "text": "我要两万个。",
+  "lang": "zh"
+ },
+ "audio/en/c13680f6eff8.mp3": {
+  "text": "I need 20,000.",
+  "lang": "en"
+ },
+ "audio/zh/4a45d4629cd7.mp3": {
+  "text": "您要红色的还是黑色的？",
+  "lang": "zh"
+ },
+ "audio/en/d676da67f29c.mp3": {
+  "text": "Red ones or black ones?",
+  "lang": "en"
+ },
+ "audio/zh/b4fb511798fb.mp3": {
+  "text": "一万个红色的，一万个黑色的。",
+  "lang": "zh"
+ },
+ "audio/en/470489af3ed0.mp3": {
+  "text": "10,000 red and 10,000 black.",
+  "lang": "en"
+ },
+ "audio/zh/01e690269caf.mp3": {
+  "text": "好的。还要别的吗？",
+  "lang": "zh"
+ },
+ "audio/en/e3595e22bea1.mp3": {
+  "text": "OK. Anything else?",
+  "lang": "en"
+ },
+ "audio/zh/7687456e43f3.mp3": {
+  "text": "还要五千支笔。",
+  "lang": "zh"
+ },
+ "audio/en/20f6f4037f02.mp3": {
+  "text": "Also 5,000 pens.",
+  "lang": "en"
+ },
+ "audio/zh/ff4cf5e07e84.mp3": {
+  "text": "没问题。我们下星期给您发合同。",
+  "lang": "zh"
+ },
+ "audio/en/09e7787efa7a.mp3": {
+  "text": "No problem. We'll send you the contract next week.",
+  "lang": "en"
+ },
+ "audio/zh/1712ca5b7e91.mp3": {
+  "text": "好！这是我们第一次合作。",
+  "lang": "zh"
+ },
+ "audio/en/81ce64c29666.mp3": {
+  "text": "Great! This is our first cooperation.",
+  "lang": "en"
+ },
+ "audio/zh/2ff4833779a5.mp3": {
+  "text": "谢谢您！我们会做得很好。",
+  "lang": "zh"
+ },
+ "audio/en/a863f1ff1cfd.mp3": {
+  "text": "Thank you! We will do a very good job.",
+  "lang": "en"
+ },
+ "audio/zh/fc1672f80e62.mp3": {
+  "text": "白色、黑色、红色、绿色。",
+  "lang": "zh"
+ },
+ "audio/en/e6b504ce481f.mp3": {
+  "text": "White, black, red, green.",
+  "lang": "en"
+ },
+ "audio/zh/9f705e6b9c4b.mp3": {
+  "text": "您要红色的还是白色的？",
+  "lang": "zh"
+ },
+ "audio/en/4f661b9afea6.mp3": {
+  "text": "Do you want red or white?",
+  "lang": "en"
+ },
+ "audio/zh/dab9ed65c881.mp3": {
+  "text": "我要三万个。",
+  "lang": "zh"
+ },
+ "audio/en/096ebf062e16.mp3": {
+  "text": "I want 30,000.",
+  "lang": "en"
+ },
+ "audio/zh/b41572653b56.mp3": {
+  "text": "还要别的吗？",
+  "lang": "zh"
+ },
+ "audio/en/a18f6bcee189.mp3": {
+  "text": "Anything else?",
+  "lang": "en"
+ },
+ "audio/zh/bbbd35625177.mp3": {
+  "text": "这是我们第一次合作。",
+  "lang": "zh"
+ },
+ "audio/en/b83f5751073b.mp3": {
+  "text": "This is our first cooperation.",
+  "lang": "en"
+ },
+ "audio/zh/351b3588059b.mp3": {
+  "text": "还是",
+  "lang": "zh"
+ },
+ "audio/en/bc2bbb95c6bd.mp3": {
+  "text": "or (in questions)",
+  "lang": "en"
+ },
+ "audio/zh/255309b988ec.mp3": {
+  "text": "白色",
+  "lang": "zh"
+ },
+ "audio/en/91a47053d77a.mp3": {
+  "text": "white",
+  "lang": "en"
+ },
+ "audio/zh/7a8ec414a45a.mp3": {
+  "text": "黑色",
+  "lang": "zh"
+ },
+ "audio/en/fe48ece43705.mp3": {
+  "text": "black",
+  "lang": "en"
+ },
+ "audio/zh/4d8604fea5a4.mp3": {
+  "text": "红色",
+  "lang": "zh"
+ },
+ "audio/en/7d953333e304.mp3": {
+  "text": "red",
+  "lang": "en"
+ },
+ "audio/zh/1d3ef2bb1624.mp3": {
+  "text": "绿色",
+  "lang": "zh"
+ },
+ "audio/en/01dc40eff9be.mp3": {
+  "text": "green",
+  "lang": "en"
+ },
+ "audio/zh/16da5447a892.mp3": {
+  "text": "次",
+  "lang": "zh"
+ },
+ "audio/en/61db3e41a1a4.mp3": {
+  "text": "time(s)",
+  "lang": "en"
+ },
+ "audio/zh/e2aff2618803.mp3": {
+  "text": "条",
+  "lang": "zh"
+ },
+ "audio/en/091fc3b0f582.mp3": {
+  "text": "(measure for long things)",
+  "lang": "en"
+ },
+ "audio/zh/574adf63d10c.mp3": {
+  "text": "书包",
+  "lang": "zh"
+ },
+ "audio/en/5a146f043fcd.mp3": {
+  "text": "school bag",
+  "lang": "en"
+ },
+ "audio/zh/95537a041241.mp3": {
+  "text": "笔",
+  "lang": "zh"
+ },
+ "audio/en/8d6786b22a2b.mp3": {
+  "text": "pen",
+  "lang": "en"
+ },
+ "audio/zh/9de9ffe03ac6.mp3": {
+  "text": "本子",
+  "lang": "zh"
+ },
+ "audio/en/8909a5f1e7d5.mp3": {
+  "text": "notebook",
+  "lang": "en"
+ },
+ "audio/en/3c9d7ac08c03.mp3": {
+  "text": "watch",
+  "lang": "en"
+ },
+ "audio/zh/f53cf77c368a.mp3": {
+  "text": "长",
+  "lang": "zh"
+ },
+ "audio/en/0a4d0ef12c23.mp3": {
+  "text": "long",
+  "lang": "en"
+ },
+ "audio/en/f7b9de8851c5.mp3": {
+  "text": "(links verb and result)",
+  "lang": "en"
+ },
+ "audio/zh/d2f8f9d7264c.mp3": {
+  "text": "订单",
+  "lang": "zh"
+ },
+ "audio/en/214f007fe27f.mp3": {
+  "text": "order (purchase order)",
+  "lang": "en"
+ },
+ "audio/zh/7226b0c07f50.mp3": {
+  "text": "支",
+  "lang": "zh"
+ },
+ "audio/en/8a1244b385b8.mp3": {
+  "text": "(measure word for pens)",
+  "lang": "en"
+ },
+ "audio/zh/4a5c93bb6aa4.mp3": {
+  "text": "合同",
+  "lang": "zh"
+ },
+ "audio/en/973307e6c6f9.mp3": {
+  "text": "contract",
+  "lang": "en"
+ },
+ "audio/zh/c5ad79fdc08c.mp3": {
+  "text": "别的",
+  "lang": "zh"
+ },
+ "audio/en/235e0b29208a.mp3": {
+  "text": "other",
+  "lang": "en"
+ },
+ "audio/zh/4554b79e5750.mp3": {
+  "text": "从河内到上海要七天。",
+  "lang": "zh"
+ },
+ "audio/en/5be6ba670863.mp3": {
+  "text": "From Hanoi to Shanghai takes seven days.",
+  "lang": "en"
+ },
+ "audio/zh/d3a59a786623.mp3": {
+  "text": "书包快要做完了。",
+  "lang": "zh"
+ },
+ "audio/en/907103e5c8ae.mp3": {
+  "text": "The bags are almost finished.",
+  "lang": "en"
+ },
+ "audio/zh/717592ed60b2.mp3": {
+  "text": "我们下星期就发货。",
+  "lang": "zh"
+ },
+ "audio/en/0d913d862e8e.mp3": {
+  "text": "We'll ship as early as next week.",
+  "lang": "en"
+ },
+ "audio/zh/7da86d4056c0.mp3": {
+  "text": "两万个书包已经做完了。",
+  "lang": "zh"
+ },
+ "audio/en/35421583b76e.mp3": {
+  "text": "The 20,000 bags are already done.",
+  "lang": "en"
+ },
+ "audio/zh/fe013e22f0ee.mp3": {
+  "text": "阮女士，我们的书包做完了吗？",
+  "lang": "zh"
+ },
+ "audio/en/a10f198e3226.mp3": {
+  "text": "Ms. Nguyen, are our school bags finished?",
+  "lang": "en"
+ },
+ "audio/zh/3e9adfa35e04.mp3": {
+  "text": "快要做完了，还有两千个。",
+  "lang": "zh"
+ },
+ "audio/en/e00f684dfc41.mp3": {
+  "text": "Almost — two thousand left.",
+  "lang": "en"
+ },
+ "audio/zh/ec033a0f5442.mp3": {
+  "text": "什么时候能发货？",
+  "lang": "zh"
+ },
+ "audio/en/7bf0e600d95d.mp3": {
+  "text": "When can you ship?",
+  "lang": "en"
+ },
+ "audio/zh/ae11904f5180.mp3": {
+  "text": "下星期一就能发货。从河内到上海要七天。",
+  "lang": "zh"
+ },
+ "audio/en/62b4ddb1945c.mp3": {
+  "text": "We can ship next Monday. Hanoi to Shanghai takes seven days.",
+  "lang": "en"
+ },
+ "audio/zh/bd3595bab918.mp3": {
+  "text": "好。我收到了就告诉你。",
+  "lang": "zh"
+ },
+ "audio/en/48570a1f7c1b.mp3": {
+  "text": "Good. I'll tell you as soon as I receive them.",
+  "lang": "en"
+ },
+ "audio/zh/b553443495a6.mp3": {
+  "text": "有什么问题，您就给我打电话。",
+  "lang": "zh"
+ },
+ "audio/en/a9c6ebc52a96.mp3": {
+  "text": "If there's any problem, just call me.",
+  "lang": "en"
+ },
+ "audio/zh/a5f4ff066876.mp3": {
+  "text": "喂，阮女士，书包已经收到了，没有坏的。谢谢！",
+  "lang": "zh"
+ },
+ "audio/en/953750058e4b.mp3": {
+  "text": "Hello, Ms. Nguyen, the bags have arrived and none are damaged. Thank you!",
+  "lang": "en"
+ },
+ "audio/en/c369fa46693e.mp3": {
+  "text": "Wonderful!",
+  "lang": "en"
+ },
+ "audio/zh/09ce5755ed63.mp3": {
+  "text": "快要发货了。",
+  "lang": "zh"
+ },
+ "audio/en/1c53ac4feff7.mp3": {
+  "text": "We're about to ship.",
+  "lang": "en"
+ },
+ "audio/zh/371a438f4216.mp3": {
+  "text": "从北京到上海要几天？",
+  "lang": "zh"
+ },
+ "audio/en/4ffd98a0d2bd.mp3": {
+  "text": "How many days from Beijing to Shanghai?",
+  "lang": "en"
+ },
+ "audio/zh/20ba949d21d3.mp3": {
+  "text": "快要过年了。",
+  "lang": "zh"
+ },
+ "audio/en/5df2a34b8b3b.mp3": {
+  "text": "It's almost New Year.",
+  "lang": "en"
+ },
+ "audio/zh/d2e493977059.mp3": {
+  "text": "我们明天就发货。",
+  "lang": "zh"
+ },
+ "audio/en/28055edd74a9.mp3": {
+  "text": "We'll ship tomorrow.",
+  "lang": "en"
+ },
+ "audio/zh/0c7e63c17580.mp3": {
+  "text": "东西已经收到了。",
+  "lang": "zh"
+ },
+ "audio/en/2105e269cec3.mp3": {
+  "text": "The goods have already arrived.",
+  "lang": "en"
+ },
+ "audio/zh/0d3ea9324e48.mp3": {
+  "text": "快要",
+  "lang": "zh"
+ },
+ "audio/en/d1dfaa836779.mp3": {
+  "text": "about to",
+  "lang": "en"
+ },
+ "audio/en/fba2ff9a035b.mp3": {
+  "text": "as early as; then",
+  "lang": "en"
+ },
+ "audio/zh/ef83ef2dfb5d.mp3": {
+  "text": "送",
+  "lang": "zh"
+ },
+ "audio/en/b106bbe854ba.mp3": {
+  "text": "to deliver; to give",
+  "lang": "en"
+ },
+ "audio/zh/5eafeb627b66.mp3": {
+  "text": "坏",
+  "lang": "zh"
+ },
+ "audio/en/237c86098243.mp3": {
+  "text": "broken, bad",
+  "lang": "en"
+ },
+ "audio/zh/448a6aaea551.mp3": {
+  "text": "错",
+  "lang": "zh"
+ },
+ "audio/en/e2da436ce4fa.mp3": {
+  "text": "wrong; mistake",
+  "lang": "en"
+ },
+ "audio/en/d795f5c52040.mp3": {
+  "text": "online",
+  "lang": "en"
+ },
+ "audio/zh/5f7a0283118e.mp3": {
+  "text": "时",
+  "lang": "zh"
+ },
+ "audio/en/ab964a0d7c16.mp3": {
+  "text": "time, when",
+  "lang": "en"
+ },
+ "audio/zh/243ab348b37d.mp3": {
+  "text": "过年",
+  "lang": "zh"
+ },
+ "audio/en/1aca5757e31e.mp3": {
+  "text": "to celebrate the New Year",
+  "lang": "en"
+ },
+ "audio/zh/728c3bd531b8.mp3": {
+  "text": "事情",
+  "lang": "zh"
+ },
+ "audio/zh/99b144f22feb.mp3": {
+  "text": "发货",
+  "lang": "zh"
+ },
+ "audio/en/8d0bd8dd28b2.mp3": {
+  "text": "to ship goods",
+  "lang": "en"
+ },
+ "audio/zh/a77be1a0e854.mp3": {
+  "text": "收到",
+  "lang": "zh"
+ },
+ "audio/en/3b17543971e8.mp3": {
+  "text": "to receive",
+  "lang": "en"
+ },
+ "audio/zh/a21edda13ecc.mp3": {
+  "text": "你们的价格比他们高。",
+  "lang": "zh"
+ },
+ "audio/en/c61b3ee182e5.mp3": {
+  "text": "Your price is higher than theirs.",
+  "lang": "en"
+ },
+ "audio/zh/0536e2cd88a7.mp3": {
+  "text": "这个比那个便宜一点儿。",
+  "lang": "zh"
+ },
+ "audio/en/f555c41a97b3.mp3": {
+  "text": "This one is a bit cheaper than that one.",
+  "lang": "en"
+ },
+ "audio/zh/dccffefbdde8.mp3": {
+  "text": "虽然价格有点儿高，但是质量很好。",
+  "lang": "zh"
+ },
+ "audio/en/f488d0183d29.mp3": {
+  "text": "Although the price is a bit high, the quality is very good.",
+  "lang": "en"
+ },
+ "audio/zh/8be9f3ab62f8.mp3": {
+  "text": "因为质量好，所以客户很多。",
+  "lang": "zh"
+ },
+ "audio/en/698715cb4b24.mp3": {
+  "text": "Because the quality is good, we have many clients.",
+  "lang": "en"
+ },
+ "audio/zh/c344d084069f.mp3": {
+  "text": "为什么这么贵？",
+  "lang": "zh"
+ },
+ "audio/en/8eaa29a38dcc.mp3": {
+  "text": "Why is it so expensive?",
+  "lang": "en"
+ },
+ "audio/zh/f2161833e5d6.mp3": {
+  "text": "阮女士，你们的价格比别的公司高。",
+  "lang": "zh"
+ },
+ "audio/en/676047ff3c30.mp3": {
+  "text": "Ms. Nguyen, your price is higher than other companies'.",
+  "lang": "en"
+ },
+ "audio/zh/505f856d7d9e.mp3": {
+  "text": "虽然我们的价格高一点儿，但是质量最好。",
+  "lang": "zh"
+ },
+ "audio/en/831202f3c745.mp3": {
+  "text": "Although our price is a bit higher, our quality is the best.",
+  "lang": "en"
+ },
+ "audio/zh/343881fea575.mp3": {
+  "text": "为什么你们的质量这么好？",
+  "lang": "zh"
+ },
+ "audio/en/7233ccbddbb3.mp3": {
+  "text": "Why is your quality so good?",
+  "lang": "en"
+ },
+ "audio/zh/5d54afa04fdb.mp3": {
+  "text": "因为每个书包我们都检查三次。",
+  "lang": "zh"
+ },
+ "audio/en/069e5283fba5.mp3": {
+  "text": "Because we check every bag three times.",
+  "lang": "en"
+ },
+ "audio/zh/360cea2538b7.mp3": {
+  "text": "我觉得不错。能不能便宜一点儿？",
+  "lang": "zh"
+ },
+ "audio/en/85ab70d1264a.mp3": {
+  "text": "I think that's good. Could it be a bit cheaper?",
+  "lang": "en"
+ },
+ "audio/zh/347273135186.mp3": {
+  "text": "您要三万个，就十一块一个，怎么样？",
+  "lang": "zh"
+ },
+ "audio/en/445a2a3089c1.mp3": {
+  "text": "If you take 30,000, then eleven yuan each. How's that?",
+  "lang": "en"
+ },
+ "audio/zh/4a43fa329a62.mp3": {
+  "text": "好，就这样！",
+  "lang": "zh"
+ },
+ "audio/en/bad3536c1724.mp3": {
+  "text": "OK, it's a deal!",
+  "lang": "en"
+ },
+ "audio/zh/833131d0d91d.mp3": {
+  "text": "所以我很喜欢。",
+  "lang": "zh"
+ },
+ "audio/en/578fb8e4a111.mp3": {
+  "text": "So I like it a lot.",
+  "lang": "en"
+ },
+ "audio/zh/6f4920dbc082.mp3": {
+  "text": "这个比那个贵。",
+  "lang": "zh"
+ },
+ "audio/en/aa82c1f6037e.mp3": {
+  "text": "This one is more expensive than that one.",
+  "lang": "en"
+ },
+ "audio/zh/82f658df19eb.mp3": {
+  "text": "虽然有点儿贵，但是很好。",
+  "lang": "zh"
+ },
+ "audio/en/3abdba944b88.mp3": {
+  "text": "Although it's a bit expensive, it's very good.",
+  "lang": "en"
+ },
+ "audio/zh/389d2e2c1dac.mp3": {
+  "text": "为什么？",
+  "lang": "zh"
+ },
+ "audio/en/bb54a4d60292.mp3": {
+  "text": "Why?",
+  "lang": "en"
+ },
+ "audio/zh/5c9ac70a557a.mp3": {
+  "text": "因为快要过年了，所以很忙。",
+  "lang": "zh"
+ },
+ "audio/en/4f3152fdc6c7.mp3": {
+  "text": "Because it's almost New Year, we're very busy.",
+  "lang": "en"
+ },
+ "audio/zh/88f7b5c0564e.mp3": {
+  "text": "比",
+  "lang": "zh"
+ },
+ "audio/en/018bbfe7db44.mp3": {
+  "text": "than; compared with",
+  "lang": "en"
+ },
+ "audio/zh/42571a62fd31.mp3": {
+  "text": "虽然",
+  "lang": "zh"
+ },
+ "audio/en/51ada07f099d.mp3": {
+  "text": "although",
+  "lang": "en"
+ },
+ "audio/zh/dd5e319f5542.mp3": {
+  "text": "但是",
+  "lang": "zh"
+ },
+ "audio/en/d602361d87bb.mp3": {
+  "text": "but",
+  "lang": "en"
+ },
+ "audio/zh/8e7c68c06c28.mp3": {
+  "text": "因为",
+  "lang": "zh"
+ },
+ "audio/en/8879fb2be196.mp3": {
+  "text": "because",
+  "lang": "en"
+ },
+ "audio/zh/69394ae4bcd4.mp3": {
+  "text": "所以",
+  "lang": "zh"
+ },
+ "audio/en/b794c43e55e2.mp3": {
+  "text": "so, therefore",
+  "lang": "en"
+ },
+ "audio/zh/5e760847024e.mp3": {
+  "text": "为什么",
+  "lang": "zh"
+ },
+ "audio/en/b723a1a32412.mp3": {
+  "text": "why",
+  "lang": "en"
+ },
+ "audio/en/b8a11469db3e.mp3": {
+  "text": "pretty good",
+  "lang": "en"
+ },
+ "audio/zh/4de777aba626.mp3": {
+  "text": "高",
+  "lang": "zh"
+ },
+ "audio/en/fbea9d6b7e2c.mp3": {
+  "text": "high, tall",
+  "lang": "en"
+ },
+ "audio/zh/417fad77f242.mp3": {
+  "text": "这样",
+  "lang": "zh"
+ },
+ "audio/en/3205d963bf03.mp3": {
+  "text": "like this",
+  "lang": "en"
+ },
+ "audio/zh/213b886006f7.mp3": {
+  "text": "那么",
+  "lang": "zh"
+ },
+ "audio/en/d73997b5e325.mp3": {
+  "text": "so, then",
+  "lang": "en"
+ },
+ "audio/zh/397827a358c0.mp3": {
+  "text": "希望",
+  "lang": "zh"
+ },
+ "audio/en/e601301e5652.mp3": {
+  "text": "to hope",
+  "lang": "en"
+ },
+ "audio/zh/b695360e1222.mp3": {
+  "text": "质量",
+  "lang": "zh"
+ },
+ "audio/en/3e418d4d0f9b.mp3": {
+  "text": "quality",
+  "lang": "en"
+ },
+ "audio/zh/37c4addaf45d.mp3": {
+  "text": "检查",
+  "lang": "zh"
+ },
+ "audio/en/8be6ad45298e.mp3": {
+  "text": "to check, inspect",
+  "lang": "en"
+ },
+ "audio/zh/43c1d73b8d92.mp3": {
+  "text": "你去过上海吗？",
+  "lang": "zh"
+ },
+ "audio/en/7c0651298f7f.mp3": {
+  "text": "Have you been to Shanghai?",
+  "lang": "en"
+ },
+ "audio/zh/83e2e04672a1.mp3": {
+  "text": "我没有去过。",
+  "lang": "zh"
+ },
+ "audio/en/57028c3ba2e5.mp3": {
+  "text": "I've never been.",
+  "lang": "en"
+ },
+ "audio/zh/8073582c853f.mp3": {
+  "text": "坐了五个小时飞机，有点儿累。",
+  "lang": "zh"
+ },
+ "audio/en/2ab725eb2245.mp3": {
+  "text": "Five hours on the plane, I'm a bit tired.",
+  "lang": "en"
+ },
+ "audio/zh/92da90a38a77.mp3": {
+  "text": "请问，洗手间在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/c74ab4d51afd.mp3": {
+  "text": "Excuse me, where is the restroom?",
+  "lang": "en"
+ },
+ "audio/zh/93395d533874.mp3": {
+  "text": "明天我送你去机场。",
+  "lang": "zh"
+ },
+ "audio/en/54f26c359ec6.mp3": {
+  "text": "Tomorrow I'll take you to the airport.",
+  "lang": "en"
+ },
+ "audio/zh/b22df427f32a.mp3": {
+  "text": "你好！我在网上预订了房间。",
+  "lang": "zh"
+ },
+ "audio/en/0b579ea1b42f.mp3": {
+  "text": "Hello! I booked a room online.",
+  "lang": "en"
+ },
+ "audio/zh/9429a73ad099.mp3": {
+  "text": "您好！请问，您叫什么名字？",
+  "lang": "zh"
+ },
+ "audio/en/b71bbbc5b6a1.mp3": {
+  "text": "Hello! What's your name, please?",
+  "lang": "en"
+ },
+ "audio/zh/2b7af12602cb.mp3": {
+  "text": "阮玲。这是我的护照。",
+  "lang": "zh"
+ },
+ "audio/en/84139f58bf40.mp3": {
+  "text": "Nguyen Linh. Here is my passport.",
+  "lang": "en"
+ },
+ "audio/zh/c0fd72ca75b1.mp3": {
+  "text": "好的。您的房间在八楼，八零六。",
+  "lang": "zh"
+ },
+ "audio/en/977274de6366.mp3": {
+  "text": "Thank you. Your room is on the 8th floor, 806.",
+  "lang": "en"
+ },
+ "audio/zh/2801468d12dc.mp3": {
+  "text": "早饭几点开始？",
+  "lang": "zh"
+ },
+ "audio/en/519be4566247.mp3": {
+  "text": "What time does breakfast start?",
+  "lang": "en"
+ },
+ "audio/zh/1eb5ab1ebb9f.mp3": {
+  "text": "早上六点半到十点。",
+  "lang": "zh"
+ },
+ "audio/en/e1b2d4a8917e.mp3": {
+  "text": "From 6:30 to 10 a.m.",
+  "lang": "en"
+ },
+ "audio/zh/5c2ef182a57c.mp3": {
+  "text": "谢谢。我坐了五个小时飞机，有点儿累。",
+  "lang": "zh"
+ },
+ "audio/en/ef129e07af65.mp3": {
+  "text": "Thanks. I was on the plane for five hours, I'm a bit tired.",
+  "lang": "en"
+ },
+ "audio/zh/0fb5f2502d1d.mp3": {
+  "text": "您休息一下吧。",
+  "lang": "zh"
+ },
+ "audio/en/73abbedad4ee.mp3": {
+  "text": "Please get some rest.",
+  "lang": "en"
+ },
+ "audio/zh/6d13dbe3201f.mp3": {
+  "text": "洗手间在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/fa8bbefe617a.mp3": {
+  "text": "Where is the restroom?",
+  "lang": "en"
+ },
+ "audio/zh/3ceeffa3c67e.mp3": {
+  "text": "你去过北京吗？",
+  "lang": "zh"
+ },
+ "audio/en/fb6781e20218.mp3": {
+  "text": "Have you been to Beijing?",
+  "lang": "en"
+ },
+ "audio/zh/2b664efec0b5.mp3": {
+  "text": "我有点儿不舒服。",
+  "lang": "zh"
+ },
+ "audio/en/ddb9ebc5eb33.mp3": {
+  "text": "I don't feel very well.",
+  "lang": "en"
+ },
+ "audio/zh/5dd3463657b2.mp3": {
+  "text": "我在网上买了机票。",
+  "lang": "zh"
+ },
+ "audio/en/f34488119ce8.mp3": {
+  "text": "I bought the plane ticket online.",
+  "lang": "en"
+ },
+ "audio/zh/1739cedbe960.mp3": {
+  "text": "我送你去机场。",
+  "lang": "zh"
+ },
+ "audio/en/7a90ca4226e4.mp3": {
+  "text": "I'll take you to the airport.",
+  "lang": "en"
+ },
+ "audio/zh/b0fad118a957.mp3": {
+  "text": "机票",
+  "lang": "zh"
+ },
+ "audio/en/beeffedbf166.mp3": {
+  "text": "plane ticket",
+  "lang": "en"
+ },
+ "audio/zh/727758f74ec9.mp3": {
+  "text": "票",
+  "lang": "zh"
+ },
+ "audio/en/72d35d6d3216.mp3": {
+  "text": "ticket",
+  "lang": "en"
+ },
+ "audio/zh/7db395f8fdc8.mp3": {
+  "text": "酒店",
+  "lang": "zh"
+ },
+ "audio/zh/27c18f7726d8.mp3": {
+  "text": "洗手间",
+  "lang": "zh"
+ },
+ "audio/en/8b2b844e65e5.mp3": {
+  "text": "restroom",
+  "lang": "en"
+ },
+ "audio/zh/0dd133e7a850.mp3": {
+  "text": "累",
+  "lang": "zh"
+ },
+ "audio/en/30180ae6271e.mp3": {
+  "text": "tired",
+  "lang": "en"
+ },
+ "audio/zh/19d4702a41d1.mp3": {
+  "text": "舒服",
+  "lang": "zh"
+ },
+ "audio/en/9cbdade7a582.mp3": {
+  "text": "comfortable; well",
+  "lang": "en"
+ },
+ "audio/zh/2f7ee78cf5c2.mp3": {
+  "text": "身体",
+  "lang": "zh"
+ },
+ "audio/en/d9edd683ddca.mp3": {
+  "text": "body; health",
+  "lang": "en"
+ },
+ "audio/en/a933caa69038.mp3": {
+  "text": "(have done before)",
+  "lang": "en"
+ },
+ "audio/en/ccb8af3a58b4.mp3": {
+  "text": "to see off; to take (someone)",
+  "lang": "en"
+ },
+ "audio/en/2541e45e3aa1.mp3": {
+  "text": "floor",
+  "lang": "en"
+ },
+ "audio/zh/b72c7c07d716.mp3": {
+  "text": "上网",
+  "lang": "zh"
+ },
+ "audio/en/8c649007b086.mp3": {
+  "text": "to go online",
+  "lang": "en"
+ },
+ "audio/zh/1adefa412b24.mp3": {
+  "text": "晴",
+  "lang": "zh"
+ },
+ "audio/en/018f3d55f3af.mp3": {
+  "text": "sunny",
+  "lang": "en"
+ },
+ "audio/zh/84315e4f4e70.mp3": {
+  "text": "阴",
+  "lang": "zh"
+ },
+ "audio/en/64486e990a60.mp3": {
+  "text": "cloudy",
+  "lang": "en"
+ },
+ "audio/zh/6efda159ede0.mp3": {
+  "text": "护照",
+  "lang": "zh"
+ },
+ "audio/en/a600590486a4.mp3": {
+  "text": "passport",
+  "lang": "en"
+ },
+ "audio/zh/53d88a6a12ef.mp3": {
+  "text": "预订",
+  "lang": "zh"
+ },
+ "audio/en/8dcff2ce5308.mp3": {
+  "text": "to book, reserve",
+  "lang": "en"
+ },
+ "audio/zh/9e46fe340b6f.mp3": {
+  "text": "这是送您的礼物。",
+  "lang": "zh"
+ },
+ "audio/en/3dff1414faa7.mp3": {
+  "text": "This is a gift for you.",
+  "lang": "en"
+ },
+ "audio/zh/f8da363e0a7f.mp3": {
+  "text": "您帮了我们很多忙。",
+  "lang": "zh"
+ },
+ "audio/en/fac378653489.mp3": {
+  "text": "You helped us a lot.",
+  "lang": "en"
+ },
+ "audio/zh/3638577f6f95.mp3": {
+  "text": "你能帮我一下吗？",
+  "lang": "zh"
+ },
+ "audio/en/cbb3d1e7229c.mp3": {
+  "text": "Could you help me for a moment?",
+  "lang": "en"
+ },
+ "audio/zh/a1026bcf021c.mp3": {
+  "text": "祝您生日快乐！",
+  "lang": "zh"
+ },
+ "audio/en/ec305be31fd5.mp3": {
+  "text": "Happy birthday!",
+  "lang": "en"
+ },
+ "audio/zh/32cef0f41fbf.mp3": {
+  "text": "过年好！",
+  "lang": "zh"
+ },
+ "audio/en/09bb8631cbed.mp3": {
+  "text": "Happy New Year!",
+  "lang": "en"
+ },
+ "audio/zh/8d9be3f8ddf8.mp3": {
+  "text": "希望我们经常合作。",
+  "lang": "zh"
+ },
+ "audio/en/ea53d394c772.mp3": {
+  "text": "I hope we work together often.",
+  "lang": "en"
+ },
+ "audio/zh/823f57cf5cf7.mp3": {
+  "text": "张先生，这是送您的礼物，越南的咖啡。",
+  "lang": "zh"
+ },
+ "audio/en/ab3499cb4040.mp3": {
+  "text": "Mr. Zhang, this is a gift for you: Vietnamese coffee.",
+  "lang": "en"
+ },
+ "audio/zh/1c1655015a01.mp3": {
+  "text": "太客气了！谢谢！我很喜欢喝咖啡。",
+  "lang": "zh"
+ },
+ "audio/en/4ed33227ba9f.mp3": {
+  "text": "That's too kind! Thank you! I love coffee.",
+  "lang": "en"
+ },
+ "audio/zh/51347775dd31.mp3": {
+  "text": "这次您帮了我们很多忙，谢谢您！",
+  "lang": "zh"
+ },
+ "audio/en/423357722432.mp3": {
+  "text": "You helped us a lot this time. Thank you!",
+  "lang": "en"
+ },
+ "audio/zh/1ff7b0afa7e8.mp3": {
+  "text": "不客气。下个月是我的生日，你们来上海，我们一起吃饭吧！",
+  "lang": "zh"
+ },
+ "audio/en/404501e006c4.mp3": {
+  "text": "You're welcome. Next month is my birthday — come to Shanghai and let's have dinner together!",
+  "lang": "en"
+ },
+ "audio/zh/66974b061fbd.mp3": {
+  "text": "好啊！祝您生日快乐！",
+  "lang": "zh"
+ },
+ "audio/en/4a0a1c8f5823.mp3": {
+  "text": "Great! Happy birthday in advance!",
+  "lang": "en"
+ },
+ "audio/zh/d7fe1ef0ea3c.mp3": {
+  "text": "谢谢！希望我们经常合作。",
+  "lang": "zh"
+ },
+ "audio/en/f28e93a29389.mp3": {
+  "text": "Thank you! I hope we work together often.",
+  "lang": "en"
+ },
+ "audio/zh/28a1615b298d.mp3": {
+  "text": "我也希望！上海见！",
+  "lang": "zh"
+ },
+ "audio/en/19884563fdd7.mp3": {
+  "text": "I hope so too! See you in Shanghai!",
+  "lang": "en"
+ },
+ "audio/zh/3b83fd25d0c1.mp3": {
+  "text": "生日快乐！",
+  "lang": "zh"
+ },
+ "audio/zh/dd98b58038e4.mp3": {
+  "text": "这是送你的。",
+  "lang": "zh"
+ },
+ "audio/en/492f7c08a7bb.mp3": {
+  "text": "This is for you.",
+  "lang": "en"
+ },
+ "audio/zh/bdaca1637f7d.mp3": {
+  "text": "谢谢你帮我。",
+  "lang": "zh"
+ },
+ "audio/en/e0616116cc40.mp3": {
+  "text": "Thank you for helping me.",
+  "lang": "en"
+ },
+ "audio/zh/0a3285ec3238.mp3": {
+  "text": "祝你过年快乐！",
+  "lang": "zh"
+ },
+ "audio/en/27637f39a225.mp3": {
+  "text": "Happy New Year to you!",
+  "lang": "en"
+ },
+ "audio/zh/e34deb5cf211.mp3": {
+  "text": "我们一起喝茶吧。",
+  "lang": "zh"
+ },
+ "audio/en/297d9c836377.mp3": {
+  "text": "Let's have tea together.",
+  "lang": "en"
+ },
+ "audio/en/f1835cb59d24.mp3": {
+  "text": "to give (as a gift)",
+  "lang": "en"
+ },
+ "audio/zh/4c2d2de3c22b.mp3": {
+  "text": "帮",
+  "lang": "zh"
+ },
+ "audio/en/2cde0b086797.mp3": {
+  "text": "to help",
+  "lang": "en"
+ },
+ "audio/zh/2a22255db550.mp3": {
+  "text": "帮忙",
+  "lang": "zh"
+ },
+ "audio/en/f1deefc922a3.mp3": {
+  "text": "to help, do a favour",
+  "lang": "en"
+ },
+ "audio/zh/40224f3095a0.mp3": {
+  "text": "生日",
+  "lang": "zh"
+ },
+ "audio/en/042432597df7.mp3": {
+  "text": "birthday",
+  "lang": "en"
+ },
+ "audio/zh/9311fd19d14b.mp3": {
+  "text": "快乐",
+  "lang": "zh"
+ },
+ "audio/en/5900525a0954.mp3": {
+  "text": "happy",
+  "lang": "en"
+ },
+ "audio/en/722460a3d9fd.mp3": {
+  "text": "coffee",
+  "lang": "en"
+ },
+ "audio/zh/e7d62f3a0b57.mp3": {
+  "text": "红茶",
+  "lang": "zh"
+ },
+ "audio/en/9f1ee74df52a.mp3": {
+  "text": "black tea",
+  "lang": "en"
+ },
+ "audio/zh/bc2ec37ec4eb.mp3": {
+  "text": "绿茶",
+  "lang": "zh"
+ },
+ "audio/en/5c806c2b6490.mp3": {
+  "text": "green tea",
+  "lang": "en"
+ },
+ "audio/zh/3f0f6e21969a.mp3": {
+  "text": "花",
+  "lang": "zh"
+ },
+ "audio/en/bc1a14d83d2d.mp3": {
+  "text": "flower",
+  "lang": "en"
+ },
+ "audio/zh/28f11a71d819.mp3": {
+  "text": "爱好",
+  "lang": "zh"
+ },
+ "audio/en/43e8aca2adfd.mp3": {
+  "text": "hobby",
+  "lang": "en"
+ },
+ "audio/en/09389a9d4f5a.mp3": {
+  "text": "to celebrate New Year",
+  "lang": "en"
+ },
+ "audio/zh/54c1d5ffe40a.mp3": {
+  "text": "礼物",
+  "lang": "zh"
+ },
+ "audio/en/427ebde994de.mp3": {
+  "text": "gift",
+  "lang": "en"
+ },
+ "audio/zh/015282d56ee7.mp3": {
+  "text": "祝",
+  "lang": "zh"
+ },
+ "audio/en/c32d4e0cd616.mp3": {
+  "text": "to wish",
+  "lang": "en"
+ },
+ "audio/zh/3dd38a7968c7.mp3": {
+  "text": "张先生，欢迎再来我们公司！请坐。",
+  "lang": "zh"
+ },
+ "audio/en/0740d5d86936.mp3": {
+  "text": "Mr. Zhang, welcome back to our company! Please sit down.",
+  "lang": "en"
+ },
+ "audio/zh/729f736ba5a2.mp3": {
+  "text": "谢谢！你们的样品我们都看了，质量很好。",
+  "lang": "zh"
+ },
+ "audio/en/f93953bcbde7.mp3": {
+  "text": "Thank you! We looked at all your samples; the quality is very good.",
+  "lang": "en"
+ },
+ "audio/zh/69479d9937e8.mp3": {
+  "text": "太好了！这次您要多少个？",
+  "lang": "zh"
+ },
+ "audio/en/d511de2fa3ff.mp3": {
+  "text": "Wonderful! How many do you need this time?",
+  "lang": "en"
+ },
+ "audio/zh/661435aaa911.mp3": {
+  "text": "三万个书包：两万个黑色的，一万个红色的。",
+  "lang": "zh"
+ },
+ "audio/en/6d23a9c0ed65.mp3": {
+  "text": "30,000 school bags: 20,000 black and 10,000 red.",
+  "lang": "en"
+ },
+ "audio/zh/0c6e57235520.mp3": {
+  "text": "好的。三万个，十一块一个。",
+  "lang": "zh"
+ },
+ "audio/en/8f1ef2f55fac.mp3": {
+  "text": "OK. 30,000 at eleven yuan each.",
+  "lang": "en"
+ },
+ "audio/zh/0c061099ea20.mp3": {
+  "text": "虽然比别的公司贵一点儿，但是你们的质量最好。可以。",
+  "lang": "zh"
+ },
+ "audio/en/e8cae5d2d053.mp3": {
+  "text": "Although it's a bit more than other companies, your quality is the best. OK.",
+  "lang": "en"
+ },
+ "audio/zh/09a668dd24db.mp3": {
+  "text": "谢谢！我们下个月十号就能发货。",
+  "lang": "zh"
+ },
+ "audio/en/8f95c246f109.mp3": {
+  "text": "Thank you! We can ship as early as the 10th of next month.",
+  "lang": "en"
+ },
+ "audio/zh/95d2393c2bc7.mp3": {
+  "text": "从河内到上海要几天？",
+  "lang": "zh"
+ },
+ "audio/en/f59caf17baad.mp3": {
+  "text": "How many days from Hanoi to Shanghai?",
+  "lang": "en"
+ },
+ "audio/zh/6d11dd50b8e7.mp3": {
+  "text": "七天左右。",
+  "lang": "zh"
+ },
+ "audio/en/b892e1c60e0e.mp3": {
+  "text": "About seven days.",
+  "lang": "en"
+ },
+ "audio/zh/6f2d3ad3ba7e.mp3": {
+  "text": "好。因为快要过年了，所以请早一点儿发货。",
+  "lang": "zh"
+ },
+ "audio/en/4f7696c63a24.mp3": {
+  "text": "Good. Because New Year is coming, please ship a bit early.",
+  "lang": "en"
+ },
+ "audio/zh/fa75f68ae7cc.mp3": {
+  "text": "没问题！我今天就给您发合同。",
+  "lang": "zh"
+ },
+ "audio/en/a282902aa838.mp3": {
+  "text": "No problem! I'll send you the contract today.",
+  "lang": "en"
+ },
+ "audio/zh/2e9f85c58300.mp3": {
+  "text": "太好了。希望我们经常合作！",
+  "lang": "zh"
+ },
+ "audio/en/4fe62cd56f00.mp3": {
+  "text": "Great. I hope we work together often!",
+  "lang": "en"
+ },
+ "audio/zh/2e035fd8e42f.mp3": {
+  "text": "我也希望！谢谢张先生！",
+  "lang": "zh"
+ },
+ "audio/en/c74f2899f58d.mp3": {
+  "text": "So do I! Thank you, Mr. Zhang!",
+  "lang": "en"
+ },
+ "audio/zh/fb79725ef4e3.mp3": {
+  "text": "我来介绍一下我们的产品。",
+  "lang": "zh"
+ },
+ "audio/en/fca10e090d4d.mp3": {
+  "text": "Let me introduce our products.",
+  "lang": "en"
+ },
+ "audio/zh/f59dfd5a79da.mp3": {
+  "text": "您要黑色的还是红色的？",
+  "lang": "zh"
+ },
+ "audio/en/1ca57b427dce.mp3": {
+  "text": "Do you want black or red?",
+  "lang": "en"
+ },
+ "audio/zh/9166d940e54c.mp3": {
+  "text": "我们下星期就能发货。",
+  "lang": "zh"
+ },
+ "audio/en/f93e0a25084d.mp3": {
+  "text": "We can ship as early as next week.",
+  "lang": "en"
+ },
+ "audio/zh/b2bca12a2715.mp3": {
+  "text": "希望我们经常合作！",
+  "lang": "zh"
+ },
+ "audio/en/bfd9d994c85e.mp3": {
+  "text": "I hope we often work together!",
+  "lang": "en"
+ },
+ "audio/zh/60f1dd3271b0.mp3": {
+  "text": "左右",
+  "lang": "zh"
+ },
+ "audio/en/79d6500fc289.mp3": {
+  "text": "about, approximately",
   "lang": "en"
  }
 }

@@ -136,3 +136,9 @@ body.hide-en .sent:hover .en, body.hide-zh .sent:hover .hz { visibility: visible
   body { background: #fff; } .sent, .pattern { break-inside: avoid; }
   details.answer > *:not(summary) { display: block; }
 }
+
+/* HSK 2 additions */
+.tag.hsk2 { color: #fff; background: var(--t4); }
+.drill { align-items: center; }
+.dlabel { flex: none; min-width: 96px; font: 800 15px var(--sans); color: var(--soft); }
+.play.syl .pys { display: flex; gap: 3px; } .play.syl .pys b { font-size: 18px; }
