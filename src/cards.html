@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HSK 1 Speaking Practice - Pinyin Sounds</title>
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif; background: #e9e4da; color: #1f2430; }
+  .card { width: 1080px; height: 1350px; background: #fbf8f2; position: relative; overflow: hidden;
+          padding: 64px 70px 56px; page-break-after: always; display: flex; flex-direction: column; }
+  .card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 14px; background: var(--accent, #c8382c); }
+  .top { display: flex; justify-content: space-between; align-items: center; font-size: 22px; letter-spacing: .08em;
+         text-transform: uppercase; color: #8a8478; font-weight: 600; }
+  .top b { color: var(--accent, #c8382c); }
+  h1 { font-size: 64px; line-height: 1.05; margin-top: 26px; font-weight: 800; letter-spacing: -.01em; }
+  .chips { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+  .chip { font-size: 34px; font-weight: 700; padding: 6px 20px; border-radius: 14px; background: var(--accent, #c8382c); color: #fff; }
+  .tip { margin-top: 22px; font-size: 24px; line-height: 1.45; background: #fff; border-left: 8px solid var(--accent, #c8382c);
+         padding: 16px 22px; border-radius: 0 12px 12px 0; color: #3a3f4b; }
+  .tip b { color: #1f2430; }
+  .list { margin-top: 26px; display: flex; flex-direction: column; gap: 14px; flex: 1; justify-content: space-evenly; }
+  .row { display: flex; gap: 22px; align-items: flex-start; }
+  .num { flex: none; width: 50px; height: 50px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 24px;
+         font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 30px; }
+  .who { flex: none; width: 50px; height: 50px; border-radius: 50%; color: #fff; font-size: 26px; font-weight: 800;
+         display: flex; align-items: center; justify-content: center; margin-top: 30px; }
+  .zh { font-family: "PingFang SC", "Heiti SC", sans-serif; font-size: 48px; line-height: 1; display: flex; flex-wrap: wrap; align-items: flex-end; }
+  .ch { display: inline-flex; flex-direction: column; align-items: center; min-width: 62px; padding: 0 4px; border-radius: 10px; }
+  .ch .py { font-family: "Avenir Next", "Helvetica Neue", sans-serif; font-size: 23px; font-weight: 600; margin-bottom: 6px; }
+  .ch.focus { background: #ffe9a8; box-shadow: inset 0 -5px 0 #f2b705; }
+  .ch.punct { min-width: 0; padding: 0 2px; }
+  .ch.blank .hz { font-family: "Avenir Next", sans-serif; color: #8a8478; }
+  .en { font-size: 25px; color: #4b5160; margin-top: 10px; }
+  .note { display: inline-block; margin-top: 8px; font-size: 21px; font-weight: 600; color: #7a4b00; background: #fff3d6;
+          padding: 3px 12px; border-radius: 8px; }
+  .t1 { color: #d6312b; } .t2 { color: #e08a00; } .t3 { color: #1e9a4b; } .t4 { color: #2a5fd0; } .t0 { color: #9a958c; }
+  .foot { display: flex; justify-content: space-between; align-items: center; font-size: 20px; color: #8a8478; margin-top: 18px; }
+  .legend { display: flex; gap: 16px; font-weight: 700; }
+  /* cover */
+  .cover { justify-content: space-between; } .cover h1 { font-size: 64px; margin-top: 0; }
+  .card.dlg h1 { font-size: 54px; }
+  .card.dlg .zh { font-size: 40px; }
+  .card.dlg .ch .py { font-size: 20px; margin-bottom: 4px; }
+  .card.dlg .en { font-size: 22px; margin-top: 6px; }
+  .card.dlg .note { font-size: 19px; margin-top: 4px; }
+  .card.dlg .list { gap: 4px; margin-top: 16px; }
+  .card.dlg .who, .card.dlg .num { margin-top: 22px; width: 44px; height: 44px; }
+  .card.dlg .tip { font-size: 22px; padding: 12px 20px; }
+  .cover .sub { font-size: 30px; color: #4b5160; margin-top: 18px; line-height: 1.4; }
+  .big-zh { font-family: "PingFang SC", sans-serif; font-size: 110px; font-weight: 600; margin-top: 20px; letter-spacing: .05em; }
+  .box { background: #fff; border-radius: 18px; padding: 20px 28px; margin-top: 22px; font-size: 23px; line-height: 1.45; }
+  .box h3 { font-size: 26px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent, #c8382c); margin-bottom: 8px; }
+  .box ol, .box ul { padding-left: 30px; }
+  .tones { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-top: 8px; text-align: center; }
+  .tones div { background: #f6f2ea; border-radius: 12px; padding: 10px 4px; font-size: 22px; }
+  .tones b { display: block; font-size: 38px; }
+  .hz-small { font-family: "PingFang SC", sans-serif; }
+  /* one-card mode for PNG export */
+  body.one .card { display: none; }
+  body.one .card.show { display: flex; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+/* Each sentence = list of tokens [hanzi, pinyin]. Pinyin syllables are separated by spaces,
+   one syllable per character, so every character gets its own pinyin on top.
+   Punctuation tokens have pinyin "". A token whose hanzi starts with "_" is a blank to fill in. */
+const CARDS = [
+  { type: "cover" },
+  {
+    title: "Tones & tone changes", accent: "#7a3fbf", chips: ["ā  á  ǎ  à  a"],
+    tip: "<b>Colors = tones:</b> red 1st (high, flat) · orange 2nd (rising) · green 3rd (low, dip) · blue 4th (falling) · gray neutral (short, light). Two 3rd tones in a row: the first one becomes 2nd. <b>不 bù</b> and <b>一 yī</b> change before a 4th tone.",
+    focus: null,
+    items: [
+      { s: [["你好","nǐ hǎo"],["！",""]], en: "Hello!", note: "3 + 3 → say “ní hǎo”" },
+      { s: [["我","wǒ"],["很","hěn"],["好","hǎo"],["。",""]], en: "I'm very well.", note: "3 + 3 + 3 → say “wó hén hǎo”" },
+      { s: [["我","wǒ"],["不","bú"],["是","shì"],["老师","lǎo shī"],["。",""]], en: "I'm not a teacher.", note: "不 bù + 4th tone → bú" },
+      { s: [["我","wǒ"],["有","yǒu"],["一","yí"],["个","gè"],["朋友","péng you"],["。",""]], en: "I have a friend.", note: "一 yī + 4th tone → yí" },
+      { s: [["谢谢","xiè xie"],["！",""],["不","bú"],["客气","kè qi"],["。",""]], en: "Thank you! — You're welcome.", note: "Neutral tone: xiè-xie, kè-qi (short & light)" },
+    ]
+  },
+  {
+    title: "Lips: b  p  m  f", accent: "#c8382c", chips: ["b","p","m","f"],
+    tip: "<b>b</b> is like “p” in <i>spy</i> (no air). <b>p</b> is the same with a strong puff of air - hold a tissue in front of your mouth, it should move. <b>m</b>, <b>f</b> are like English.",
+    focus: /^[bpmf]/,
+    items: [
+      { s: [["爸爸","bà ba"],["，",""],["妈妈","mā ma"],["，",""],["你们","nǐ men"],["好","hǎo"],["！",""]], en: "Hi, Mom and Dad!" },
+      { s: [["他","tā"],["是","shì"],["我","wǒ"],["的","de"],["朋友","péng you"],["。",""]], en: "He is my friend." },
+      { s: [["我们","wǒ men"],["吃","chī"],["米饭","mǐ fàn"],["。",""]], en: "We eat rice." },
+      { s: [["这","zhè"],["本","běn"],["书","shū"],["很","hěn"],["漂亮","piào liang"],["。",""]], en: "This book is very pretty." },
+      { s: [["我","wǒ"],["坐","zuò"],["飞机","fēi jī"],["去","qù"],["北京","běi jīng"],["。",""]], en: "I'm flying to Beijing." },
+    ]
+  },
+  {
+    title: "Tongue tip: d  t  n  l", accent: "#d06a12", chips: ["d","t","n","l"],
+    tip: "<b>d</b> = “t” in <i>stop</i> (no air), <b>t</b> = with a puff of air. Keep <b>n</b> and <b>l</b> clearly apart: <b>n</b> goes through the nose, <b>l</b> lets air flow past the sides of the tongue.",
+    focus: /^[dtnl]/,
+    items: [
+      { s: [["你","nǐ"],["叫","jiào"],["什么","shén me"],["名字","míng zi"],["？",""]], en: "What's your name?" },
+      { s: [["老师","lǎo shī"],["，",""],["你好","nǐ hǎo"],["！",""]], en: "Hello, teacher!" },
+      { s: [["天气","tiān qì"],["太","tài"],["冷","lěng"],["了","le"],["。",""]], en: "The weather is too cold." },
+      { s: [["你","nǐ"],["多","duō"],["大","dà"],["了","le"],["？",""]], en: "How old are you?" },
+      { s: [["我","wǒ"],["的","de"],["电脑","diàn nǎo"],["在","zài"],["桌子","zhuō zi"],["上","shang"],["。",""]], en: "My computer is on the table." },
+    ]
+  },
+  {
+    title: "Back of tongue: g  k  h", accent: "#1e8a4a", chips: ["g","k","h"],
+    tip: "<b>g</b> = “k” in <i>sky</i> (no air), <b>k</b> = with a puff of air. <b>h</b> is rougher than English “h” - a little friction in the throat, like “ch” in Scottish <i>loch</i>.",
+    focus: /^[gkh]/,
+    items: [
+      { s: [["我","wǒ"],["很","hěn"],["高兴","gāo xìng"],["。",""]], en: "I'm very happy." },
+      { s: [["我","wǒ"],["喜欢","xǐ huan"],["喝","hē"],["茶","chá"],["。",""]], en: "I like drinking tea." },
+      { s: [["他","tā"],["在","zài"],["看","kàn"],["电视","diàn shì"],["。",""]], en: "He is watching TV." },
+      { s: [["你","nǐ"],["会","huì"],["开","kāi"],["车","chē"],["吗","ma"],["？",""]], en: "Can you drive?" },
+      { s: [["你","nǐ"],["在","zài"],["哪儿","nǎ r"],["工作","gōng zuò"],["？",""]], en: "Where do you work?" },
+    ]
+  },
+  {
+    title: "Smile sounds: j  q  x", accent: "#0f7c8c", chips: ["j","q","x"],
+    tip: "Tongue tip down behind the lower teeth, lips spread in a smile. <b>j</b> ≈ “j” in <i>jeep</i>, <b>q</b> ≈ “ch” in <i>cheese</i> with air, <b>x</b> ≈ a soft “sh”. After j q x, the “u” is really <b>ü</b>: qù, xué.",
+    focus: /^[jqx]/,
+    items: [
+      { s: [["今天","jīn tiān"],["几","jǐ"],["号","hào"],["？",""]], en: "What's the date today?" },
+      { s: [["请","qǐng"],["坐","zuò"],["！",""],["请","qǐng"],["喝","hē"],["茶","chá"],["！",""]], en: "Please have a seat! Please have some tea!" },
+      { s: [["现在","xiàn zài"],["几","jǐ"],["点","diǎn"],["？",""]], en: "What time is it now?" },
+      { s: [["我","wǒ"],["想","xiǎng"],["去","qù"],["学校","xué xiào"],["。",""]], en: "I want to go to school." },
+      { s: [["对不起","duì bu qǐ"],["！",""],["没","méi"],["关系","guān xi"],["。",""]], en: "Sorry! — It's okay." },
+    ]
+  },
+  {
+    title: "Curled tongue: zh  ch  sh  r", accent: "#b0306e", chips: ["zh","ch","sh","r"],
+    tip: "Curl the tongue tip up and back toward the roof of the mouth. <b>zh</b> ≈ “j” in <i>judge</i>, <b>ch</b> ≈ “ch” in <i>church</i> with air, <b>sh</b> ≈ “sh” in <i>shirt</i>, <b>r</b> ≈ “s” in <i>pleasure</i>.",
+    focus: /^(zh|ch|sh|r)/,
+    items: [
+      { s: [["这","zhè"],["是","shì"],["什么","shén me"],["？",""]], en: "What is this?" },
+      { s: [["他","tā"],["是","shì"],["中国","zhōng guó"],["人","rén"],["。",""]], en: "He is Chinese." },
+      { s: [["认识","rèn shi"],["你","nǐ"],["很","hěn"],["高兴","gāo xìng"],["！",""]], en: "Nice to meet you!" },
+      { s: [["你","nǐ"],["吃","chī"],["饭","fàn"],["了","le"],["吗","ma"],["？",""]], en: "Have you eaten? (a friendly greeting)" },
+      { s: [["你","nǐ"],["住","zhù"],["在","zài"],["哪儿","nǎ r"],["？",""]], en: "Where do you live?" },
+    ]
+  },
+  {
+    title: "Flat tongue: z  c  s", accent: "#3456b8", chips: ["z","c","s"],
+    tip: "Tongue flat, tip touching the back of the upper teeth. <b>z</b> ≈ “ds” in <i>kids</i>, <b>c</b> ≈ “ts” in <i>cats</i> with air, <b>s</b> = English “s”. Compare: <b>sì</b> (four, flat) vs <b>shí</b> (ten, curled).",
+    focus: /^(z|c|s)(?!h)/,
+    items: [
+      { s: [["再见","zài jiàn"],["！",""]], en: "Goodbye!" },
+      { s: [["这个","zhè ge"],["菜","cài"],["很","hěn"],["好吃","hǎo chī"],["。",""]], en: "This dish is delicious." },
+      { s: [["她","tā"],["今年","jīn nián"],["四","sì"],["岁","suì"],["。",""]], en: "She is four years old this year." },
+      { s: [["我","wǒ"],["会","huì"],["写","xiě"],["汉字","hàn zì"],["。",""]], en: "I can write Chinese characters." },
+      { s: [["十","shí"],["是","shì"],["十","shí"],["，",""],["四","sì"],["是","shì"],["四","sì"],["。",""]], en: "Ten is ten, four is four. (curled vs flat!)" },
+    ]
+  },
+  {
+    title: "y  w  and the ü sound", accent: "#8a6d12", chips: ["y","w","ü"],
+    tip: "<b>ü</b>: say “ee”, keep the tongue there, then round your lips like whistling. It is written <b>u</b> after j, q, x, y (yǔ, qù) but still pronounced ü. <b>y</b> and <b>w</b> are glides, like English.",
+    focus: /^[yw]|ü|^[jqx]u/,
+    items: [
+      { s: [["你","nǐ"],["要","yào"],["喝","hē"],["水","shuǐ"],["吗","ma"],["？",""]], en: "Would you like some water?" },
+      { s: [["喂","wéi"],["，",""],["你好","nǐ hǎo"],["！",""]], en: "Hello? (on the phone)" },
+      { s: [["我","wǒ"],["在","zài"],["医院","yī yuàn"],["工作","gōng zuò"],["。",""]], en: "I work at a hospital." },
+      { s: [["下","xià"],["雨","yǔ"],["了","le"],["！",""]], en: "It's raining!" },
+      { s: [["她","tā"],["是","shì"],["我","wǒ"],["女儿","nǚ ér"],["。",""]], en: "She is my daughter." },
+    ]
+  },
+  {
+    title: "Endings: -n  -ng  er", accent: "#4a7a1e", chips: ["an / ang","en / eng","in / ing","ong","er"],
+    tip: "<b>-n</b>: finish with the tongue tip touching behind the upper teeth. <b>-ng</b>: tongue tip stays down, back of the tongue rises, like “song”. <b>er</b>: say “uh” and curl the tongue back.",
+    focus: /(an|en|in|ang|eng|ing|ong|ian)$|^er$/,
+    items: [
+      { s: [["我","wǒ"],["去","qù"],["商店","shāng diàn"],["买","mǎi"],["东西","dōng xi"],["。",""]], en: "I'm going to the store to buy some things." },
+      { s: [["我","wǒ"],["想","xiǎng"],["看","kàn"],["电影","diàn yǐng"],["。",""]], en: "I want to watch a movie." },
+      { s: [["北京","běi jīng"],["很","hěn"],["冷","lěng"],["。",""]], en: "Beijing is very cold.", note: "hěn (-n) vs lěng (-ng)" },
+      { s: [["明天","míng tiān"],["见","jiàn"],["！",""]], en: "See you tomorrow!" },
+      { s: [["我","wǒ"],["有","yǒu"],["一","yí"],["个","gè"],["儿子","ér zi"],["。",""]], en: "I have a son." },
+    ]
+  },
+  {
+    title: "Put it together: HelloTalk chat", accent: "#c8382c", chips: ["Role-play"], dialogue: true,
+    tip: "Read <b>A</b> yourself, ask your language partner to read <b>B</b>. Then swap. Put your own name in the blank.",
+    focus: null,
+    items: [
+      { who: "A", s: [["你好","nǐ hǎo"],["！",""],["你","nǐ"],["叫","jiào"],["什么","shén me"],["名字","míng zi"],["？",""]], en: "Hi! What's your name?" },
+      { who: "B", s: [["我","wǒ"],["叫","jiào"],["小明","xiǎo míng"],["。",""],["你","nǐ"],["呢","ne"],["？",""]], en: "I'm Xiaoming. And you?" },
+      { who: "A", s: [["我","wǒ"],["叫","jiào"],["_____",""],["。",""],["认识","rèn shi"],["你","nǐ"],["很","hěn"],["高兴","gāo xìng"],["！",""]], en: "I'm ____. Nice to meet you!" },
+      { who: "B", s: [["你","nǐ"],["是","shì"],["哪","nǎ"],["国","guó"],["人","rén"],["？",""]], en: "Which country are you from?" },
+      { who: "A", s: [["我","wǒ"],["是","shì"],["越南","yuè nán"],["人","rén"],["。",""]], en: "I'm Vietnamese.", note: "越南 = Vietnam (bonus word)" },
+      { who: "B", s: [["你","nǐ"],["会","huì"],["说","shuō"],["汉语","hàn yǔ"],["吗","ma"],["？",""]], en: "Can you speak Chinese?" },
+      { who: "A", s: [["会","huì"],["一点儿","yì diǎn r"],["。",""],["谢谢","xiè xie"],["！",""]], en: "A little. Thanks!" },
+    ]
+  },
+];
+
+const TONE_MARKS = { "āēīōūǖ": 1, "áéíóúǘ": 2, "ǎěǐǒǔǚ": 3, "àèìòùǜ": 4 };
+function toneOf(syl) {
+  for (const [marks, t] of Object.entries(TONE_MARKS)) for (const c of syl) if (marks.includes(c)) return t;
+  return 0;
+}
+function plainKeepU(syl) {
+  // NFD splits ǚ into u + caron + diaeresis; rebuild ü before stripping tones
+  return syl.normalize("NFD").replace(/u\u0308/g, "ü").replace(/u([\u0300-\u036f]*)\u0308/g, "ü").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
+function renderSentence(tokens, focus) {
+  let html = "";
+  for (const [hz, py] of tokens) {
+    if (hz.startsWith("_")) { html += `<span class="ch blank"><span class="py">&nbsp;</span><span class="hz">${hz}</span></span>`; continue; }
+    if (!py) { html += `<span class="ch punct"><span class="py">&nbsp;</span><span class="hz">${hz}</span></span>`; continue; }
+    const chars = [...hz], syls = py.split(" ");
+    chars.forEach((c, i) => {
+      const s = syls[i] || "", t = toneOf(s);
+      const isFocus = focus && s && focus.test(plainKeepU(s));
+      html += `<span class="ch${isFocus ? " focus" : ""}"><span class="py t${t}">${s}</span><span class="hz">${c}</span></span>`;
+    });
+  }
+  return html;
+}
+
+const LEGEND = `<div class="legend"><span class="t1">● 1st</span><span class="t2">● 2nd</span><span class="t3">● 3rd</span><span class="t4">● 4th</span><span class="t0">● neutral</span></div>`;
+const TOTAL = CARDS.length;
+
+function renderCover(i) {
+  return `<section class="card cover" style="--accent:#c8382c">
+    <div class="top"><span><b>HSK 1</b> · Speaking practice</span><span>${i + 1} / ${TOTAL}</span></div>
+    <div class="big-zh">你好！</div>
+    <h1>Say every Pinyin sound<br>in real HSK 1 sentences</h1>
+    <p class="sub">${TOTAL - 2} sound groups · 52 short sentences · Chinese + pinyin + English.<br>The <span style="background:#ffe9a8;padding:0 8px;border-radius:6px">yellow</span> characters carry the sound you are training.</p>
+    <div class="box"><h3>Tone colors</h3>
+      <div class="tones">
+        <div class="t1"><b>mā</b>1st · high</div><div class="t2"><b>má</b>2nd · rising</div>
+        <div class="t3"><b>mǎ</b>3rd · low dip</div><div class="t4"><b>mà</b>4th · falling</div>
+        <div class="t0"><b>ma</b>neutral</div>
+      </div></div>
+    <div class="box"><h3>How to practice on HelloTalk</h3>
+      <ol>
+        <li>Post one card in Moments and write: <i>“Learning HSK 1 - please correct my pronunciation!”</i></li>
+        <li>Send a <b>voice message</b> reading each sentence 2 times: slowly, then normal speed.</li>
+        <li>Ask partners to record the same sentence - copy their rhythm and tones.</li>
+        <li>Use the <b>Correction</b> tool on their replies and save the hard ones.</li>
+      </ol></div>
+    <div class="foot"><span>Swipe for the next card →</span>${LEGEND}</div>
+  </section>`;
+}
+
+function renderCard(card, i) {
+  const rows = card.items.map((it, k) => `
+    <div class="row">
+      ${card.dialogue ? `<div class="who" style="background:${it.who === "A" ? "#c8382c" : "#2a5fd0"}">${it.who}</div>` : `<div class="num">${k + 1}</div>`}
+      <div>
+        <div class="zh">${renderSentence(it.s, card.focus)}</div>
+        <div class="en">${it.en}</div>
+        ${it.note ? `<div class="note">${it.note}</div>` : ""}
+      </div>
+    </div>`).join("");
+  return `<section class="card${card.dialogue ? " dlg" : ""}" style="--accent:${card.accent}">
+    <div class="top"><span><b>HSK 1</b> · Pinyin sounds</span><span>${i + 1} / ${TOTAL}</span></div>
+    <h1>${card.title}</h1>
+    <div class="chips">${card.chips.map(c => `<span class="chip">${c}</span>`).join("")}</div>
+    <div class="tip">${card.tip}</div>
+    <div class="list">${rows}</div>
+    <div class="foot"><span>Read aloud 3× · record yourself · compare</span>${LEGEND}</div>
+  </section>`;
+}
+
+document.getElementById("app").innerHTML = CARDS.map((c, i) => c.type === "cover" ? renderCover(i) : renderCard(c, i)).join("");
+
+const n = new URLSearchParams(location.search).get("card");
+if (n !== null) {
+  document.body.classList.add("one");
+  document.querySelectorAll(".card")[+n].classList.add("show");
+}
+</script>
+</body>
+</html>
