@@ -12,6 +12,7 @@ Every sentence has **Chinese characters, colour-coded pinyin, English, and audio
 
 | Stage | Lessons | 内容 |
 |---|---|---|
+| **Everyday Chinese · start here** | 30 days × 5 short sentences (HSK 1 words only): hello, names, numbers, family, time, food, shopping, weather, phone, taxi, friends, HelloTalk… An image card for each day and an "I practised today" tracker | 每日汉语：30天，每天5句 |
 | **Stage 1 · Pronunciation** | P1 Tones & tone changes · P2 All initials (7 groups) · P3 Finals & endings · P4 HelloTalk chat · P5 Pinyin chart | 声调、变调、声母、韵母、拼音表 |
 | **Stage 2 · Business situations** | 1 Meeting people · 2 Company & job · 3 Numbers & contacts · 4 Time & appointments · 5 Phone calls · 6 Prices & buying · 7 Business meals · 8 Business trips · 9 At the office · 10 Review: first meeting with a client | 见面、公司、电话号码、约时间、打电话、价格、请客吃饭、出差、办公室、复习 |
 | **HSK 2 · Stage 1** | Q1 Tone pairs (all 20 combinations) · Q2 Neutral tone, 儿 and rhythm | 双音节声调、轻声、儿化 |
@@ -39,7 +40,7 @@ Each business unit follows the same steps: **words → sentence patterns → dia
 
 ## Edit the content · 修改内容
 
-All lessons are written in two files: `src/content_hsk1.py` and `src/content_hsk2.py`. A sentence looks like this:
+All lessons are written in three files: `src/content_daily.py` (30 days), `src/content_hsk1.py` and `src/content_hsk2.py`. Daily image cards: `python3 src/make_daily_cards.py`. A sentence looks like this:
 
 ```python
 S("我|wǒ 在|zài 公司|gōng.sī 工作|gōng.zuò 。", "I work at a company.")

@@ -44,6 +44,21 @@
     }
   });
 
+  // Everyday Chinese: "I practised today" ticks, remembered on this device.
+  const isDone = d => { try { return localStorage.getItem("bc-done-" + d) === "1"; } catch (_) { return false; } };
+  document.querySelectorAll("button.done").forEach(b => {
+    const paint = () => { b.classList.toggle("on", isDone(b.dataset.day)); b.textContent = isDone(b.dataset.day) ? "✓ Done! See you tomorrow 明天见" : "✓ I practised today"; };
+    paint();
+    b.addEventListener("click", () => { try { localStorage.setItem("bc-done-" + b.dataset.day, isDone(b.dataset.day) ? "" : "1"); } catch (_) {} paint(); });
+  });
+  const tiles = document.querySelectorAll(".lesson.day");
+  if (tiles.length) {
+    let n = 0;
+    tiles.forEach(t => { if (isDone(t.dataset.day)) { t.classList.add("done"); n++; } });
+    const c = document.querySelector(".progress .count"); if (c) c.textContent = n;
+    const bar = document.querySelector(".progress .bar i"); if (bar) bar.style.width = (n / tiles.length * 100) + "%";
+  }
+
   const openAll = () => document.querySelectorAll("details").forEach(d => d.open = true);
   window.addEventListener("beforeprint", openAll);
   if (location.search.includes("print")) openAll();

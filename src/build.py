@@ -10,7 +10,7 @@ from pathlib import Path
 SRC = Path(__file__).resolve().parent
 ROOT = SRC.parent
 sys.path.insert(0, str(SRC))
-import content_hsk1, content_hsk2
+import content_hsk1, content_hsk2, content_daily
 
 def _words(name): return set((SRC / name).read_text(encoding="utf-8").strip().split(","))
 HSK1 = _words("hsk1_words.txt")
@@ -172,7 +172,7 @@ def page(title, body, depth=1, active=""):
 <body>
 <header class="bar">
   <a class="brand" href="{up}index.html">商务汉语 <span>Business Chinese</span></a>
-  <nav><a href="{up}hsk1/index.html"{' class="on"' if active=="hsk1" else ""}>HSK 1</a><a href="{up}hsk2/index.html"{' class="on"' if active=="hsk2" else ""}>HSK 2</a></nav>
+  <nav><a href="{up}daily/index.html"{' class="on"' if active=="daily" else ""}>每日 Daily</a><a href="{up}hsk1/index.html"{' class="on"' if active=="hsk1" else ""}>HSK 1</a><a href="{up}hsk2/index.html"{' class="on"' if active=="hsk2" else ""}>HSK 2</a></nav>
   <div class="tools">
     <button data-toggle="hide-py" title="Hide / show pinyin">拼音</button>
     <button data-toggle="hide-en" title="Hide / show English">EN</button>
@@ -183,7 +183,7 @@ def page(title, body, depth=1, active=""):
 <main>
 {body}
 </main>
-<footer>Business Chinese · HSK 1 → HSK 2 · free to share for learning (CC BY-NC-SA 4.0) · audio is computer-generated, ask a native speaker to check you.</footer>
+<footer>Everyday Chinese · Business Chinese HSK 1 → HSK 2 · free to share for learning (CC BY-NC-SA 4.0) · audio is computer-generated, ask a native speaker to check you.</footer>
 <script src="{up}assets/app.js"></script>
 </body>
 </html>
@@ -345,15 +345,16 @@ def build_home():
 meeting clients, phone calls, prices, orders, factory visits, deliveries and business trips. Every sentence has <b>Chinese characters, colour-coded pinyin,
 English and audio</b>.</p>
 <p class="lead" lang="zh-CN">也适合学英语的中国朋友：每句话都有英文和英文录音。可以隐藏汉字，用英语练习。</p>
-<a class="cta" href="hsk1/index.html">Start HSK 1 →</a>
+<a class="cta" href="daily/index.html">New to Chinese? Start with 5 sentences a day →</a>
 </section>
 <div class="levels">
+  <a class="level easy" href="daily/index.html"><b>每日 Daily</b><span>Easiest start · 最容易</span><p>Everyday Chinese: 30 days × 5 short sentences, with audio and an image card for HelloTalk</p></a>
   <a class="level" href="hsk1/index.html"><b>HSK 1</b><span>Ready · 已完成</span><p>Pinyin from zero + 10 business units: meeting people, phone calls, prices, meals, trips</p></a>
   <a class="level" href="hsk2/index.html"><b>HSK 2</b><span>Ready · 已完成</span><p>Tone pairs + 10 business units: appointments, factory visits, orders, delivery, comparing offers, gifts</p></a>
 </div>
 <h2>How to use · 使用方法</h2>
 <ol class="rules">
-<li>Go in order: HSK 1 Stage 1 → Stage 2 → HSK 2. One unit a day is enough.</li>
+<li>Go in order: Everyday Chinese (30 days) → HSK 1 → HSK 2. A little every day beats a lot once a week.</li>
 <li>Tap <b>▶ 中</b> to hear Chinese, <b>▶ EN</b> for English. <b>🐢</b> slows the audio down.</li>
 <li>Use the buttons at the top to hide <b>拼音</b>, <b>EN</b> or <b>汉字</b> and test yourself.</li>
 <li>Pinyin colours show the tone: <span class="t1">red 1st</span> · <span class="t2">orange 2nd</span> · <span class="t3">green 3rd</span> · <span class="t4">blue 4th</span> · <span class="t0">grey neutral</span>.</li>
@@ -361,6 +362,44 @@ English and audio</b>.</p>
 </ol>'''
     return page("Home", body, depth=0)
 
+
+# ------------------------------------------------------------------ everyday Chinese (30 days)
+
+def build_day(Dy, i, days):
+    sents = "".join(sentence(s, Dy["id"], prefix=f'<span class="num">{k+1}</span>') for k, s in enumerate(Dy["sentences"]))
+    body = f'''<p class="crumb"><a href="index.html">Everyday Chinese</a> · Day {Dy["num"]} / 30</p>
+<p class="kicker">Day {Dy["num"]} · 第{Dy["num"]}天</p>
+<h1>{esc(Dy["title"])} <span class="zh-title">{Dy["title_zh"]}</span></h1>
+{LEGEND}
+<div class="soundtip"><b>Sound of the day</b> {Dy["sound"]}</div>
+<button class="playall">▶ Play all 5 sentences</button><div class="dialogue daily">{sents}</div>
+<div class="hellotalk"><b>Today on HelloTalk</b> (about 10 minutes)
+<ol><li>Tap 🐢 and listen to each sentence twice.</li><li>Say it out loud 3 times, then hide the pinyin (拼音) and try again.</li>
+<li>Send sentence {min(5, Dy["num"] % 5 + 1)} as a <b>voice message</b> and ask: <i>“Is my pronunciation OK? 我说的对吗？”</i></li></ol></div>
+<p class="donebox"><button class="done" data-day="{Dy["id"]}">✓ I practised today</button>
+<a class="cardlink" href="../cards/daily-{Dy["num"]:02d}.png">🖼 Image card for HelloTalk</a></p>
+{nav_prev_next(days, i)}'''
+    return page(f'Day {Dy["num"]} {Dy["title"]}', body, active="daily")
+
+def build_daily_index():
+    tiles = "".join(f'<a class="lesson day" data-day="{d["id"]}" href="{d["id"]}.html"><b>{d["num"]}</b><span>{esc(d["title"])}<br><small>{d["title_zh"]}</small></span></a>' for d in C.DAYS)
+    body = f'''<h1>Everyday Chinese <span class="zh-title">每日汉语 · 30 days</span></h1>
+<p class="lead"><b>5 short sentences a day, for 30 days.</b> No grammar tables, no long exercises: listen, repeat, and send one voice message on HelloTalk.
+Every word is from the HSK 1 list, so after 30 days you have also covered a big part of HSK 1.</p>
+<p class="lead" lang="zh-CN">每天五句，三十天。也适合学英语的中国朋友：每句话都有英文和英文录音。</p>
+<div class="progress"><div class="bar"><i style="width:0"></i></div><span><b class="count">0</b> / 30 days done</span></div>
+<div class="lessons days">{tiles}</div>
+<h2>When you finish</h2>
+<p>Go on to <a href="../hsk1/index.html">HSK 1</a> (pinyin in depth + work situations), then <a href="../hsk2/index.html">HSK 2</a>.</p>'''
+    return page("Everyday Chinese", body, active="daily")
+
+def build_daily():
+    global C, LV, ALLOWED
+    C, LV, ALLOWED = content_daily, {"key": "daily", "label": "Everyday Chinese"}, HSK1
+    days = [(d["id"], f'Day {d["num"]} {d["title"]}') for d in C.DAYS]
+    out = {f'daily/{d["id"]}.html': build_day(d, i, days) for i, d in enumerate(C.DAYS)}
+    out["daily/index.html"] = build_daily_index()
+    return out
 
 def build_level(key):
     global C, LV, ALLOWED, ORDER
@@ -382,7 +421,7 @@ def build_level(key):
     return out
 
 def main():
-    out = {}
+    out = build_daily()
     out.update(build_level("hsk1"))
     out.update(build_level("hsk2"))
     out["index.html"] = build_home()

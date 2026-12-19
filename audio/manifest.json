@@ -1,4 +1,1192 @@
 {
+ "audio/zh/3590c51882b9.mp3": {
+  "text": "你好！",
+  "lang": "zh"
+ },
+ "audio/en/1d08efb25281.mp3": {
+  "text": "Hello!",
+  "lang": "en"
+ },
+ "audio/zh/0e39fd1c8a8a.mp3": {
+  "text": "您好！",
+  "lang": "zh"
+ },
+ "audio/en/783ba1ab3b3e.mp3": {
+  "text": "Hello! (polite, to older people or clients)",
+  "lang": "en"
+ },
+ "audio/zh/550908f6f682.mp3": {
+  "text": "你好吗？",
+  "lang": "zh"
+ },
+ "audio/en/47a1286b07e2.mp3": {
+  "text": "How are you?",
+  "lang": "en"
+ },
+ "audio/zh/a0ad9ca73bf6.mp3": {
+  "text": "我很好，谢谢！",
+  "lang": "zh"
+ },
+ "audio/en/819909157930.mp3": {
+  "text": "I'm fine, thank you!",
+  "lang": "en"
+ },
+ "audio/zh/9487495af1de.mp3": {
+  "text": "再见！",
+  "lang": "zh"
+ },
+ "audio/en/2289feaa71dd.mp3": {
+  "text": "Goodbye!",
+  "lang": "en"
+ },
+ "audio/zh/0f4ae93b467c.mp3": {
+  "text": "你叫什么名字？",
+  "lang": "zh"
+ },
+ "audio/en/77fdbf791c19.mp3": {
+  "text": "What's your name?",
+  "lang": "en"
+ },
+ "audio/zh/a547c72dfb47.mp3": {
+  "text": "我叫玲。",
+  "lang": "zh"
+ },
+ "audio/en/448867131003.mp3": {
+  "text": "My name is Linh.",
+  "lang": "en"
+ },
+ "audio/zh/0e8bce8183db.mp3": {
+  "text": "你是哪国人？",
+  "lang": "zh"
+ },
+ "audio/en/6cb1b8635dfc.mp3": {
+  "text": "Which country are you from?",
+  "lang": "en"
+ },
+ "audio/zh/15752827e763.mp3": {
+  "text": "我是越南人。",
+  "lang": "zh"
+ },
+ "audio/en/bd38f6a99860.mp3": {
+  "text": "I'm Vietnamese.",
+  "lang": "en"
+ },
+ "audio/zh/bc19e06f363a.mp3": {
+  "text": "认识你很高兴！",
+  "lang": "zh"
+ },
+ "audio/en/0dcd7ea84c49.mp3": {
+  "text": "Nice to meet you!",
+  "lang": "en"
+ },
+ "audio/zh/c6f54773b8ad.mp3": {
+  "text": "谢谢！",
+  "lang": "zh"
+ },
+ "audio/en/cad3c386a340.mp3": {
+  "text": "Thank you!",
+  "lang": "en"
+ },
+ "audio/zh/de5044ec3579.mp3": {
+  "text": "不客气。",
+  "lang": "zh"
+ },
+ "audio/en/413b62e48a2e.mp3": {
+  "text": "You're welcome.",
+  "lang": "en"
+ },
+ "audio/zh/b5218ffa25e6.mp3": {
+  "text": "对不起！",
+  "lang": "zh"
+ },
+ "audio/en/2ada011a5cd8.mp3": {
+  "text": "Sorry!",
+  "lang": "en"
+ },
+ "audio/zh/a39727447bb9.mp3": {
+  "text": "没关系。",
+  "lang": "zh"
+ },
+ "audio/en/e33ca65da468.mp3": {
+  "text": "That's OK.",
+  "lang": "en"
+ },
+ "audio/zh/ba9b810f7b45.mp3": {
+  "text": "没事。",
+  "lang": "zh"
+ },
+ "audio/en/c81b91dcc259.mp3": {
+  "text": "No problem. / I'm fine.",
+  "lang": "en"
+ },
+ "audio/zh/15f6b638fcc3.mp3": {
+  "text": "一、二、三、四、五。",
+  "lang": "zh"
+ },
+ "audio/en/51579bb8db97.mp3": {
+  "text": "One, two, three, four, five.",
+  "lang": "en"
+ },
+ "audio/zh/0e94c14c5537.mp3": {
+  "text": "六、七、八、九、十。",
+  "lang": "zh"
+ },
+ "audio/en/853452c359be.mp3": {
+  "text": "Six, seven, eight, nine, ten.",
+  "lang": "en"
+ },
+ "audio/zh/3e8b18c9128d.mp3": {
+  "text": "你今年多大？",
+  "lang": "zh"
+ },
+ "audio/en/262a49e7cab3.mp3": {
+  "text": "How old are you?",
+  "lang": "en"
+ },
+ "audio/zh/a0137baf57a2.mp3": {
+  "text": "我三十岁。",
+  "lang": "zh"
+ },
+ "audio/en/933188ac4f8a.mp3": {
+  "text": "I'm thirty.",
+  "lang": "en"
+ },
+ "audio/zh/f73a24b39a71.mp3": {
+  "text": "你的手机号是多少？",
+  "lang": "zh"
+ },
+ "audio/en/3580be197760.mp3": {
+  "text": "What's your phone number?",
+  "lang": "en"
+ },
+ "audio/zh/6615c6d425d0.mp3": {
+  "text": "你家有几口人？",
+  "lang": "zh"
+ },
+ "audio/en/97f87a92e4de.mp3": {
+  "text": "How many people are in your family?",
+  "lang": "en"
+ },
+ "audio/zh/28987a170de1.mp3": {
+  "text": "我家有四口人。",
+  "lang": "zh"
+ },
+ "audio/en/f578d0678d64.mp3": {
+  "text": "There are four of us.",
+  "lang": "en"
+ },
+ "audio/zh/6be62d65a7ed.mp3": {
+  "text": "这是我妈妈。",
+  "lang": "zh"
+ },
+ "audio/en/8a64628b58a5.mp3": {
+  "text": "This is my mum.",
+  "lang": "en"
+ },
+ "audio/zh/12a26b195234.mp3": {
+  "text": "他是我哥哥。",
+  "lang": "zh"
+ },
+ "audio/en/3cc25a90af9c.mp3": {
+  "text": "He's my older brother.",
+  "lang": "en"
+ },
+ "audio/zh/c4a63df2f1a7.mp3": {
+  "text": "我有一个女儿。",
+  "lang": "zh"
+ },
+ "audio/en/f14ee064d4c9.mp3": {
+  "text": "I have a daughter.",
+  "lang": "en"
+ },
+ "audio/zh/bcadc7863065.mp3": {
+  "text": "现在几点？",
+  "lang": "zh"
+ },
+ "audio/en/38484c88ae8e.mp3": {
+  "text": "What time is it now?",
+  "lang": "en"
+ },
+ "audio/zh/0e3f28ed264e.mp3": {
+  "text": "现在八点半。",
+  "lang": "zh"
+ },
+ "audio/en/3466517d36f9.mp3": {
+  "text": "It's half past eight.",
+  "lang": "en"
+ },
+ "audio/zh/85222f8cc3f2.mp3": {
+  "text": "今天星期几？",
+  "lang": "zh"
+ },
+ "audio/en/61885399a63a.mp3": {
+  "text": "What day is it today?",
+  "lang": "en"
+ },
+ "audio/zh/cae252e6c0cb.mp3": {
+  "text": "今天星期六。",
+  "lang": "zh"
+ },
+ "audio/en/e3adce41a183.mp3": {
+  "text": "It's Saturday.",
+  "lang": "en"
+ },
+ "audio/zh/e4c87b046a8d.mp3": {
+  "text": "明天见！",
+  "lang": "zh"
+ },
+ "audio/en/5983129398f9.mp3": {
+  "text": "See you tomorrow!",
+  "lang": "en"
+ },
+ "audio/zh/9c1192c46221.mp3": {
+  "text": "你想吃什么？",
+  "lang": "zh"
+ },
+ "audio/en/31052c040c4c.mp3": {
+  "text": "What would you like to eat?",
+  "lang": "en"
+ },
+ "audio/zh/eab126a8cd88.mp3": {
+  "text": "我想吃饺子。",
+  "lang": "zh"
+ },
+ "audio/en/cd8cf35e0cc4.mp3": {
+  "text": "I'd like some dumplings.",
+  "lang": "en"
+ },
+ "audio/zh/3a5bd3a56cfa.mp3": {
+  "text": "我要米饭。",
+  "lang": "zh"
+ },
+ "audio/en/809a0a6c35fc.mp3": {
+  "text": "I'd like rice.",
+  "lang": "en"
+ },
+ "audio/zh/8c3380064574.mp3": {
+  "text": "这个很好吃！",
+  "lang": "zh"
+ },
+ "audio/en/4080de1c9a37.mp3": {
+  "text": "This is delicious!",
+  "lang": "en"
+ },
+ "audio/zh/7ac84ca98bdc.mp3": {
+  "text": "我吃好了，谢谢！",
+  "lang": "zh"
+ },
+ "audio/en/32ecf9cf2fd7.mp3": {
+  "text": "I've had enough, thank you!",
+  "lang": "en"
+ },
+ "audio/zh/d742fd24eda7.mp3": {
+  "text": "你喝什么？",
+  "lang": "zh"
+ },
+ "audio/en/cc7b619c693b.mp3": {
+  "text": "What would you like to drink?",
+  "lang": "en"
+ },
+ "audio/zh/13efd6492f13.mp3": {
+  "text": "我喝水。",
+  "lang": "zh"
+ },
+ "audio/en/bd1fb2f849d1.mp3": {
+  "text": "I'll have water.",
+  "lang": "en"
+ },
+ "audio/zh/a3564d820c60.mp3": {
+  "text": "你喜欢喝茶吗？",
+  "lang": "zh"
+ },
+ "audio/en/367e43f677fb.mp3": {
+  "text": "Do you like tea?",
+  "lang": "en"
+ },
+ "audio/zh/9cd9e7200690.mp3": {
+  "text": "我非常喜欢。",
+  "lang": "zh"
+ },
+ "audio/en/4284a0a5378d.mp3": {
+  "text": "I really like it.",
+  "lang": "en"
+ },
+ "audio/zh/c857d41b39c7.mp3": {
+  "text": "不要了，谢谢。",
+  "lang": "zh"
+ },
+ "audio/en/eed79ebfb711.mp3": {
+  "text": "No more for me, thanks.",
+  "lang": "en"
+ },
+ "audio/zh/fbeac7bc2d9f.mp3": {
+  "text": "这个多少钱？",
+  "lang": "zh"
+ },
+ "audio/en/91b09bb7cbe5.mp3": {
+  "text": "How much is this?",
+  "lang": "en"
+ },
+ "audio/zh/1077f6d1b622.mp3": {
+  "text": "二十块。",
+  "lang": "zh"
+ },
+ "audio/en/222521ccd236.mp3": {
+  "text": "Twenty yuan.",
+  "lang": "en"
+ },
+ "audio/zh/10ab2bd215a5.mp3": {
+  "text": "太贵了！",
+  "lang": "zh"
+ },
+ "audio/en/91820d9b8f43.mp3": {
+  "text": "That's too expensive!",
+  "lang": "en"
+ },
+ "audio/zh/f339e9a78a29.mp3": {
+  "text": "便宜一点儿吧！",
+  "lang": "zh"
+ },
+ "audio/en/a73032e12803.mp3": {
+  "text": "A bit cheaper, please!",
+  "lang": "en"
+ },
+ "audio/zh/21756eea6dbb.mp3": {
+  "text": "好，我买这个。",
+  "lang": "zh"
+ },
+ "audio/en/24ba074cef32.mp3": {
+  "text": "OK, I'll take this one.",
+  "lang": "en"
+ },
+ "audio/zh/4f48c87987f4.mp3": {
+  "text": "你在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/d4a269eeca8e.mp3": {
+  "text": "Where are you?",
+  "lang": "en"
+ },
+ "audio/zh/10dd61701875.mp3": {
+  "text": "我在家。",
+  "lang": "zh"
+ },
+ "audio/en/762a88679189.mp3": {
+  "text": "I'm at home.",
+  "lang": "en"
+ },
+ "audio/zh/2f49dd709a68.mp3": {
+  "text": "你家在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/0f20757090e9.mp3": {
+  "text": "Where do you live?",
+  "lang": "en"
+ },
+ "audio/zh/4a2932da484f.mp3": {
+  "text": "我家在学校那边。",
+  "lang": "zh"
+ },
+ "audio/en/268badc8cef8.mp3": {
+  "text": "I live over by the school.",
+  "lang": "en"
+ },
+ "audio/zh/acd0b97425c2.mp3": {
+  "text": "请问，书店在哪儿？",
+  "lang": "zh"
+ },
+ "audio/en/790ec1d82655.mp3": {
+  "text": "Excuse me, where is the bookshop?",
+  "lang": "en"
+ },
+ "audio/zh/9b5a0fa8188b.mp3": {
+  "text": "今天天气怎么样？",
+  "lang": "zh"
+ },
+ "audio/en/776d4770c9da.mp3": {
+  "text": "What's the weather like today?",
+  "lang": "en"
+ },
+ "audio/zh/022be765a484.mp3": {
+  "text": "今天很热。",
+  "lang": "zh"
+ },
+ "audio/en/c31bc5b161ce.mp3": {
+  "text": "It's hot today.",
+  "lang": "en"
+ },
+ "audio/zh/85a69c06e7a1.mp3": {
+  "text": "明天很冷。",
+  "lang": "zh"
+ },
+ "audio/en/c05e4695bc26.mp3": {
+  "text": "It will be cold tomorrow.",
+  "lang": "en"
+ },
+ "audio/zh/92eecb0aaffd.mp3": {
+  "text": "下雨了。",
+  "lang": "zh"
+ },
+ "audio/en/46458cf8ba4c.mp3": {
+  "text": "It's raining.",
+  "lang": "en"
+ },
+ "audio/zh/7f40ec40d1c1.mp3": {
+  "text": "今天天气真好！",
+  "lang": "zh"
+ },
+ "audio/en/0dff7ff4c841.mp3": {
+  "text": "The weather is really nice today!",
+  "lang": "en"
+ },
+ "audio/zh/7d51a1ac4b58.mp3": {
+  "text": "你喜欢做什么？",
+  "lang": "zh"
+ },
+ "audio/en/1904867665d2.mp3": {
+  "text": "What do you like doing?",
+  "lang": "en"
+ },
+ "audio/zh/8a4944612577.mp3": {
+  "text": "我喜欢看书。",
+  "lang": "zh"
+ },
+ "audio/en/64f19581dbd4.mp3": {
+  "text": "I like reading.",
+  "lang": "en"
+ },
+ "audio/zh/06596db69972.mp3": {
+  "text": "我也喜欢唱歌。",
+  "lang": "zh"
+ },
+ "audio/en/4df53073729d.mp3": {
+  "text": "I also like singing.",
+  "lang": "en"
+ },
+ "audio/zh/802727380da6.mp3": {
+  "text": "你喜欢看电影吗？",
+  "lang": "zh"
+ },
+ "audio/en/39cc4d2163a3.mp3": {
+  "text": "Do you like watching films?",
+  "lang": "en"
+ },
+ "audio/zh/35b301794d04.mp3": {
+  "text": "我很喜欢，你呢？",
+  "lang": "zh"
+ },
+ "audio/en/1a082a55baf5.mp3": {
+  "text": "I love it. And you?",
+  "lang": "en"
+ },
+ "audio/zh/87425a73d4a1.mp3": {
+  "text": "你做什么工作？",
+  "lang": "zh"
+ },
+ "audio/en/faf30825c961.mp3": {
+  "text": "What do you do?",
+  "lang": "en"
+ },
+ "audio/zh/642725264235.mp3": {
+  "text": "我是老师。",
+  "lang": "zh"
+ },
+ "audio/en/bf839b3faf63.mp3": {
+  "text": "I'm a teacher.",
+  "lang": "en"
+ },
+ "audio/zh/504e5919cb9d.mp3": {
+  "text": "你在哪儿工作？",
+  "lang": "zh"
+ },
+ "audio/en/eb19fd5da42e.mp3": {
+  "text": "Where do you work?",
+  "lang": "en"
+ },
+ "audio/zh/817f1573ce03.mp3": {
+  "text": "我在大学工作。",
+  "lang": "zh"
+ },
+ "audio/en/0259b7ebd22b.mp3": {
+  "text": "I work at a university.",
+  "lang": "en"
+ },
+ "audio/zh/896d665fbe7d.mp3": {
+  "text": "我今天很忙。",
+  "lang": "zh"
+ },
+ "audio/en/369576928dbe.mp3": {
+  "text": "I'm very busy today.",
+  "lang": "en"
+ },
+ "audio/zh/350690fde2ec.mp3": {
+  "text": "我在学习汉语。",
+  "lang": "zh"
+ },
+ "audio/en/cf94841f029f.mp3": {
+  "text": "I'm learning Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/b897f3697f37.mp3": {
+  "text": "我会说一点儿汉语。",
+  "lang": "zh"
+ },
+ "audio/en/b7e52a6f3e87.mp3": {
+  "text": "I can speak a little Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/739e4fd6796c.mp3": {
+  "text": "这个字怎么读？",
+  "lang": "zh"
+ },
+ "audio/en/56cdbf7f5f98.mp3": {
+  "text": "How do you read this character?",
+  "lang": "en"
+ },
+ "audio/zh/35aaba304378.mp3": {
+  "text": "请再说一下。",
+  "lang": "zh"
+ },
+ "audio/en/19fbdda6cf81.mp3": {
+  "text": "Could you say it again, please?",
+  "lang": "en"
+ },
+ "audio/zh/32a95d0e7a5c.mp3": {
+  "text": "对不起，我不知道。",
+  "lang": "zh"
+ },
+ "audio/en/d68284e8a8b5.mp3": {
+  "text": "Sorry, I don't know.",
+  "lang": "en"
+ },
+ "audio/zh/827895ac8a45.mp3": {
+  "text": "你好，我想学习汉语。",
+  "lang": "zh"
+ },
+ "audio/en/8d479f91f8ee.mp3": {
+  "text": "Hi, I'd like to learn Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/f8b9154644f4.mp3": {
+  "text": "我们可以做朋友吗？",
+  "lang": "zh"
+ },
+ "audio/en/3d2e3ba03cc3.mp3": {
+  "text": "Can we be friends?",
+  "lang": "en"
+ },
+ "audio/zh/0437751eca3d.mp3": {
+  "text": "你想学越南语吗？",
+  "lang": "zh"
+ },
+ "audio/en/0dd501115523.mp3": {
+  "text": "Would you like to learn Vietnamese?",
+  "lang": "en"
+ },
+ "audio/zh/361c33f77c95.mp3": {
+  "text": "请听一下我说的汉语。",
+  "lang": "zh"
+ },
+ "audio/en/d6a4bab9d5ff.mp3": {
+  "text": "Please listen to my Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/494f8b1fab97.mp3": {
+  "text": "我说的对吗？",
+  "lang": "zh"
+ },
+ "audio/en/476e6260f89e.mp3": {
+  "text": "Did I say it right?",
+  "lang": "en"
+ },
+ "audio/zh/900a084a0883.mp3": {
+  "text": "喂，你好！",
+  "lang": "zh"
+ },
+ "audio/en/0cdd5fc4eb71.mp3": {
+  "text": "Hello? (on the phone)",
+  "lang": "en"
+ },
+ "audio/zh/d04e1d2b729f.mp3": {
+  "text": "请问，你是谁？",
+  "lang": "zh"
+ },
+ "audio/en/494e3716f3ba.mp3": {
+  "text": "Sorry, who's calling?",
+  "lang": "en"
+ },
+ "audio/zh/c22b230c15db.mp3": {
+  "text": "我是玲。",
+  "lang": "zh"
+ },
+ "audio/en/e2c67ffebdb0.mp3": {
+  "text": "It's Linh.",
+  "lang": "en"
+ },
+ "audio/zh/31f00be1f1f4.mp3": {
+  "text": "他现在不在。",
+  "lang": "zh"
+ },
+ "audio/en/c19dd1296c16.mp3": {
+  "text": "He isn't here right now.",
+  "lang": "en"
+ },
+ "audio/zh/d6339c3dfb2e.mp3": {
+  "text": "我晚上给你打电话。",
+  "lang": "zh"
+ },
+ "audio/en/064949029570.mp3": {
+  "text": "I'll call you this evening.",
+  "lang": "en"
+ },
+ "audio/zh/63b956cc8b9b.mp3": {
+  "text": "你明天有时间吗？",
+  "lang": "zh"
+ },
+ "audio/en/233d1a9a71fb.mp3": {
+  "text": "Are you free tomorrow?",
+  "lang": "en"
+ },
+ "audio/zh/262cd2b0039a.mp3": {
+  "text": "有，什么事？",
+  "lang": "zh"
+ },
+ "audio/en/18dcc279e60b.mp3": {
+  "text": "Yes, what's up?",
+  "lang": "en"
+ },
+ "audio/zh/3662124394c0.mp3": {
+  "text": "我们去看电影吧！",
+  "lang": "zh"
+ },
+ "audio/en/c58032ed0a3c.mp3": {
+  "text": "Let's go and see a film!",
+  "lang": "en"
+ },
+ "audio/zh/b00bcf8fc637.mp3": {
+  "text": "几点？",
+  "lang": "zh"
+ },
+ "audio/en/218b8bb98322.mp3": {
+  "text": "What time?",
+  "lang": "en"
+ },
+ "audio/zh/0b70ca84c367.mp3": {
+  "text": "下午三点，电影院见！",
+  "lang": "zh"
+ },
+ "audio/en/3ebefe3e9fd7.mp3": {
+  "text": "3 p.m., see you at the cinema!",
+  "lang": "en"
+ },
+ "audio/zh/a34bce625323.mp3": {
+  "text": "我坐出租车去。",
+  "lang": "zh"
+ },
+ "audio/en/bb95a6997354.mp3": {
+  "text": "I'll go by taxi.",
+  "lang": "en"
+ },
+ "audio/zh/e7b219d21e10.mp3": {
+  "text": "请去这个饭店。",
+  "lang": "zh"
+ },
+ "audio/en/d9075331f9f4.mp3": {
+  "text": "To this hotel, please.",
+  "lang": "en"
+ },
+ "audio/zh/af93592972dd.mp3": {
+  "text": "到了吗？",
+  "lang": "zh"
+ },
+ "audio/en/a513083f38b1.mp3": {
+  "text": "Are we there yet?",
+  "lang": "en"
+ },
+ "audio/zh/9ce68f34188e.mp3": {
+  "text": "到了！",
+  "lang": "zh"
+ },
+ "audio/en/0fa9aa2dbb39.mp3": {
+  "text": "We're here!",
+  "lang": "en"
+ },
+ "audio/zh/d22729b40274.mp3": {
+  "text": "多少钱？",
+  "lang": "zh"
+ },
+ "audio/en/4f5b67522851.mp3": {
+  "text": "How much is it?",
+  "lang": "en"
+ },
+ "audio/zh/ca3eac6a765e.mp3": {
+  "text": "我今天很高兴！",
+  "lang": "zh"
+ },
+ "audio/en/f709026c7502.mp3": {
+  "text": "I'm very happy today!",
+  "lang": "en"
+ },
+ "audio/zh/1d123d6f609d.mp3": {
+  "text": "我有点儿忙。",
+  "lang": "zh"
+ },
+ "audio/en/d01e6cd9080e.mp3": {
+  "text": "I'm a bit busy.",
+  "lang": "en"
+ },
+ "audio/zh/abbf22b51611.mp3": {
+  "text": "我不太好。",
+  "lang": "zh"
+ },
+ "audio/en/0504a9e6e683.mp3": {
+  "text": "I'm not so good.",
+  "lang": "en"
+ },
+ "audio/zh/b410b6f8e19e.mp3": {
+  "text": "我想休息一下。",
+  "lang": "zh"
+ },
+ "audio/en/57c4c9746865.mp3": {
+  "text": "I want to rest for a bit.",
+  "lang": "en"
+ },
+ "audio/zh/485845c8d756.mp3": {
+  "text": "我想回家睡觉。",
+  "lang": "zh"
+ },
+ "audio/en/fef5b818d344.mp3": {
+  "text": "I want to go home and sleep.",
+  "lang": "en"
+ },
+ "audio/zh/2036373214a6.mp3": {
+  "text": "你怎么了？",
+  "lang": "zh"
+ },
+ "audio/en/6392b3fa39d8.mp3": {
+  "text": "What's wrong?",
+  "lang": "en"
+ },
+ "audio/zh/82116873c2c3.mp3": {
+  "text": "我生病了。",
+  "lang": "zh"
+ },
+ "audio/en/e3b5ca0a12e4.mp3": {
+  "text": "I'm ill.",
+  "lang": "en"
+ },
+ "audio/zh/0b56c1c83625.mp3": {
+  "text": "去医院看看吧。",
+  "lang": "zh"
+ },
+ "audio/en/c39d2c298d6b.mp3": {
+  "text": "Go and see a doctor at the hospital.",
+  "lang": "en"
+ },
+ "audio/zh/fb0e016c76f5.mp3": {
+  "text": "医生说多喝水。",
+  "lang": "zh"
+ },
+ "audio/en/3e64b2939c67.mp3": {
+  "text": "The doctor says drink lots of water.",
+  "lang": "en"
+ },
+ "audio/zh/1356c8b79a2e.mp3": {
+  "text": "你好好休息。",
+  "lang": "zh"
+ },
+ "audio/en/20dabb99a8ff.mp3": {
+  "text": "Get some good rest.",
+  "lang": "en"
+ },
+ "audio/zh/1f72161d8db2.mp3": {
+  "text": "他是我的好朋友。",
+  "lang": "zh"
+ },
+ "audio/en/6042bd80b63a.mp3": {
+  "text": "He's my good friend.",
+  "lang": "en"
+ },
+ "audio/zh/1b9a9c32eac9.mp3": {
+  "text": "我们是同学。",
+  "lang": "zh"
+ },
+ "audio/en/1fceac54ae52.mp3": {
+  "text": "We're classmates.",
+  "lang": "en"
+ },
+ "audio/zh/0bc58bc624c8.mp3": {
+  "text": "她很漂亮。",
+  "lang": "zh"
+ },
+ "audio/en/988be1b72cc7.mp3": {
+  "text": "She's very pretty.",
+  "lang": "en"
+ },
+ "audio/zh/dccb700644b8.mp3": {
+  "text": "你有中国朋友吗？",
+  "lang": "zh"
+ },
+ "audio/en/a3d9e88812a7.mp3": {
+  "text": "Do you have Chinese friends?",
+  "lang": "en"
+ },
+ "audio/zh/0e0267cfac4b.mp3": {
+  "text": "我有很多中国朋友。",
+  "lang": "zh"
+ },
+ "audio/en/2346c7f6244d.mp3": {
+  "text": "I have lots of Chinese friends.",
+  "lang": "en"
+ },
+ "audio/zh/bec49db6954c.mp3": {
+  "text": "星期天你做什么？",
+  "lang": "zh"
+ },
+ "audio/en/dab42d921c5b.mp3": {
+  "text": "What do you do on Sundays?",
+  "lang": "en"
+ },
+ "audio/zh/1c10a6f33cac.mp3": {
+  "text": "我去商店买衣服。",
+  "lang": "zh"
+ },
+ "audio/en/35d2fac70707.mp3": {
+  "text": "I go shopping for clothes.",
+  "lang": "en"
+ },
+ "audio/zh/f254c2e1df10.mp3": {
+  "text": "我在家做饭。",
+  "lang": "zh"
+ },
+ "audio/en/90497922de45.mp3": {
+  "text": "I cook at home.",
+  "lang": "en"
+ },
+ "audio/zh/e1f51f708efe.mp3": {
+  "text": "你想去玩吗？",
+  "lang": "zh"
+ },
+ "audio/en/46f4b165f04f.mp3": {
+  "text": "Do you want to go out and have fun?",
+  "lang": "en"
+ },
+ "audio/zh/a085198e033b.mp3": {
+  "text": "好的！我去！",
+  "lang": "zh"
+ },
+ "audio/en/6dd9ebb76aa7.mp3": {
+  "text": "OK! I'm in!",
+  "lang": "en"
+ },
+ "audio/zh/2ec8f1f6a629.mp3": {
+  "text": "昨天你去哪儿了？",
+  "lang": "zh"
+ },
+ "audio/en/3b7b833737ac.mp3": {
+  "text": "Where did you go yesterday?",
+  "lang": "en"
+ },
+ "audio/zh/a506732b89ac.mp3": {
+  "text": "我去北京了。",
+  "lang": "zh"
+ },
+ "audio/en/dbb5fce55590.mp3": {
+  "text": "I went to Beijing.",
+  "lang": "en"
+ },
+ "audio/zh/fb167c1e6388.mp3": {
+  "text": "我昨天看见你了。",
+  "lang": "zh"
+ },
+ "audio/en/92ac4855fb41.mp3": {
+  "text": "I saw you yesterday.",
+  "lang": "en"
+ },
+ "audio/zh/b4994b6c258d.mp3": {
+  "text": "你什么时候回家？",
+  "lang": "zh"
+ },
+ "audio/en/08517ab9ed9a.mp3": {
+  "text": "When are you going home?",
+  "lang": "en"
+ },
+ "audio/zh/8403568d3b39.mp3": {
+  "text": "下个月。",
+  "lang": "zh"
+ },
+ "audio/en/c02f70d5e91f.mp3": {
+  "text": "Next month.",
+  "lang": "en"
+ },
+ "audio/zh/0866d0394a59.mp3": {
+  "text": "你的汉语很好！",
+  "lang": "zh"
+ },
+ "audio/en/f0317aac5783.mp3": {
+  "text": "Your Chinese is very good!",
+  "lang": "en"
+ },
+ "audio/zh/159940fe4379.mp3": {
+  "text": "哪里哪里！",
+  "lang": "zh"
+ },
+ "audio/en/38b34bf8dbe4.mp3": {
+  "text": "Oh, not really!",
+  "lang": "en"
+ },
+ "audio/zh/89f6c3506da3.mp3": {
+  "text": "你的衣服真好看！",
+  "lang": "zh"
+ },
+ "audio/en/ca0ca8fdb615.mp3": {
+  "text": "Your clothes are really nice!",
+  "lang": "en"
+ },
+ "audio/zh/90251a57ac5f.mp3": {
+  "text": "你唱歌很好听！",
+  "lang": "zh"
+ },
+ "audio/en/6a0e80c9a996.mp3": {
+  "text": "You sing beautifully!",
+  "lang": "en"
+ },
+ "audio/zh/f9cb2dff5740.mp3": {
+  "text": "谢谢，你太好了！",
+  "lang": "zh"
+ },
+ "audio/en/9e35193e70d8.mp3": {
+  "text": "Thank you, you're so kind!",
+  "lang": "en"
+ },
+ "audio/zh/0729111f0916.mp3": {
+  "text": "请问，这是什么？",
+  "lang": "zh"
+ },
+ "audio/en/7accbb265f1c.mp3": {
+  "text": "Excuse me, what is this?",
+  "lang": "en"
+ },
+ "audio/zh/7e0863968be7.mp3": {
+  "text": "我可以坐这儿吗？",
+  "lang": "zh"
+ },
+ "audio/en/edf35a2763d6.mp3": {
+  "text": "May I sit here?",
+  "lang": "en"
+ },
+ "audio/zh/81a884fa3b75.mp3": {
+  "text": "可以，请坐！",
+  "lang": "zh"
+ },
+ "audio/en/2f499239baf9.mp3": {
+  "text": "Sure, please sit down!",
+  "lang": "en"
+ },
+ "audio/zh/c7d822d3849e.mp3": {
+  "text": "我能看看吗？",
+  "lang": "zh"
+ },
+ "audio/en/b81357a101d2.mp3": {
+  "text": "May I have a look?",
+  "lang": "en"
+ },
+ "audio/zh/ecbae9fe010c.mp3": {
+  "text": "请你写一下。",
+  "lang": "zh"
+ },
+ "audio/en/5f2b6a3bfe55.mp3": {
+  "text": "Could you write it down, please?",
+  "lang": "en"
+ },
+ "audio/zh/4e55e11997fe.mp3": {
+  "text": "我早上六点起床。",
+  "lang": "zh"
+ },
+ "audio/en/5cd9c65c4936.mp3": {
+  "text": "I get up at six in the morning.",
+  "lang": "en"
+ },
+ "audio/zh/18db8232b934.mp3": {
+  "text": "我七点吃早饭。",
+  "lang": "zh"
+ },
+ "audio/en/1074cb04b24d.mp3": {
+  "text": "I have breakfast at seven.",
+  "lang": "en"
+ },
+ "audio/zh/f6c405d9b175.mp3": {
+  "text": "八点上班。",
+  "lang": "zh"
+ },
+ "audio/en/fd278434d284.mp3": {
+  "text": "I start work at eight.",
+  "lang": "en"
+ },
+ "audio/zh/2825a641d183.mp3": {
+  "text": "我五点半下班。",
+  "lang": "zh"
+ },
+ "audio/en/13bc499475f5.mp3": {
+  "text": "I finish work at half past five.",
+  "lang": "en"
+ },
+ "audio/zh/9f7579c8c4cc.mp3": {
+  "text": "晚上十点睡觉。",
+  "lang": "zh"
+ },
+ "audio/en/2fe2f864e92f.mp3": {
+  "text": "I go to bed at ten at night.",
+  "lang": "en"
+ },
+ "audio/zh/58db381452cf.mp3": {
+  "text": "我住在河内。",
+  "lang": "zh"
+ },
+ "audio/en/f5c8651aa4b9.mp3": {
+  "text": "I live in Hanoi.",
+  "lang": "en"
+ },
+ "audio/zh/0dd0a0ec7a85.mp3": {
+  "text": "我家有一只猫。",
+  "lang": "zh"
+ },
+ "audio/en/fe1be76efde4.mp3": {
+  "text": "We have a cat.",
+  "lang": "en"
+ },
+ "audio/zh/d2db6ab997a0.mp3": {
+  "text": "我的房间不大。",
+  "lang": "zh"
+ },
+ "audio/en/9ab655fad5e5.mp3": {
+  "text": "My room isn't big.",
+  "lang": "en"
+ },
+ "audio/zh/ed81526e01cb.mp3": {
+  "text": "桌子上有很多书。",
+  "lang": "zh"
+ },
+ "audio/en/923910b0b4d7.mp3": {
+  "text": "There are lots of books on the desk.",
+  "lang": "en"
+ },
+ "audio/zh/2e1022c9758e.mp3": {
+  "text": "欢迎你来我家！",
+  "lang": "zh"
+ },
+ "audio/en/08098c9608f5.mp3": {
+  "text": "You're welcome to come to my place!",
+  "lang": "en"
+ },
+ "audio/zh/1f2a484ed8ba.mp3": {
+  "text": "我要回家了。",
+  "lang": "zh"
+ },
+ "audio/en/810b6c94cc9a.mp3": {
+  "text": "I have to go home now.",
+  "lang": "en"
+ },
+ "audio/zh/af1f27164233.mp3": {
+  "text": "很晚了。",
+  "lang": "zh"
+ },
+ "audio/en/ef51271bfd07.mp3": {
+  "text": "It's late.",
+  "lang": "en"
+ },
+ "audio/zh/28cd7ccd8924.mp3": {
+  "text": "今天很好玩儿！",
+  "lang": "zh"
+ },
+ "audio/en/4d67c72c49cb.mp3": {
+  "text": "Today was really fun!",
+  "lang": "en"
+ },
+ "audio/zh/97d1b485c86e.mp3": {
+  "text": "我们明天再见。",
+  "lang": "zh"
+ },
+ "audio/en/40d649a3db14.mp3": {
+  "text": "Let's meet again tomorrow.",
+  "lang": "en"
+ },
+ "audio/en/daa538aad2ce.mp3": {
+  "text": "Bye!",
+  "lang": "en"
+ },
+ "audio/zh/a1fb7a8c0f3b.mp3": {
+  "text": "大家好！",
+  "lang": "zh"
+ },
+ "audio/en/1436d76a47da.mp3": {
+  "text": "Hello, everyone!",
+  "lang": "en"
+ },
+ "audio/zh/70f5a57043e3.mp3": {
+  "text": "我叫玲，是越南人。",
+  "lang": "zh"
+ },
+ "audio/en/11c48cacbc5b.mp3": {
+  "text": "My name is Linh, I'm Vietnamese.",
+  "lang": "en"
+ },
+ "audio/zh/ea0679b35139.mp3": {
+  "text": "我是大学老师。",
+  "lang": "zh"
+ },
+ "audio/en/4e5a75b6c7e9.mp3": {
+  "text": "I'm a university teacher.",
+  "lang": "en"
+ },
+ "audio/zh/454acd7aa4d1.mp3": {
+  "text": "我喜欢学习汉语。",
+  "lang": "zh"
+ },
+ "audio/en/789f9f4ad9b3.mp3": {
+  "text": "I like learning Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/b4dadce3d20f.mp3": {
+  "text": "认识大家很高兴！",
+  "lang": "zh"
+ },
+ "audio/en/9cb9cb76d469.mp3": {
+  "text": "Nice to meet you all!",
+  "lang": "en"
+ },
+ "audio/zh/f37ab06481d0.mp3": {
+  "text": "你好！你叫什么名字？",
+  "lang": "zh"
+ },
+ "audio/en/8179e8e9f04b.mp3": {
+  "text": "Hi! What's your name?",
+  "lang": "en"
+ },
+ "audio/zh/638ad349f402.mp3": {
+  "text": "我叫小明。你呢？",
+  "lang": "zh"
+ },
+ "audio/en/eb9d31cfa762.mp3": {
+  "text": "I'm Xiaoming. And you?",
+  "lang": "en"
+ },
+ "audio/zh/b964a423a3d1.mp3": {
+  "text": "我叫玲，我在学习汉语。",
+  "lang": "zh"
+ },
+ "audio/en/b48440441271.mp3": {
+  "text": "I'm Linh, I'm learning Chinese.",
+  "lang": "en"
+ },
+ "audio/zh/bbfe1ad1f185.mp3": {
+  "text": "谢谢！我们做朋友吧！",
+  "lang": "zh"
+ },
+ "audio/en/00bec41629f7.mp3": {
+  "text": "Thanks! Let's be friends!",
+  "lang": "en"
+ },
  "audio/zh/cb7f447a7bee.mp3": {
   "text": "妈",
   "lang": "zh"
@@ -59,14 +1247,6 @@
   "text": "四",
   "lang": "zh"
  },
- "audio/zh/3590c51882b9.mp3": {
-  "text": "你好！",
-  "lang": "zh"
- },
- "audio/en/1d08efb25281.mp3": {
-  "text": "Hello!",
-  "lang": "en"
- },
  "audio/zh/e639af3c201e.mp3": {
   "text": "我很好。",
   "lang": "zh"
@@ -74,10 +1254,6 @@
  "audio/en/f1c9f9de6586.mp3": {
   "text": "I'm very well.",
   "lang": "en"
- },
- "audio/zh/0e39fd1c8a8a.mp3": {
-  "text": "您好！",
-  "lang": "zh"
  },
  "audio/en/9d47854a0128.mp3": {
   "text": "Hello! (polite, to a client or a boss)",
@@ -179,14 +1355,6 @@
   "text": "This one isn't cheap.",
   "lang": "en"
  },
- "audio/zh/0f4ae93b467c.mp3": {
-  "text": "你叫什么名字？",
-  "lang": "zh"
- },
- "audio/en/77fdbf791c19.mp3": {
-  "text": "What's your name?",
-  "lang": "en"
- },
  "audio/zh/46dc1b869a57.mp3": {
   "text": "老师，你好！",
   "lang": "zh"
@@ -207,10 +1375,6 @@
   "text": "你多大了？",
   "lang": "zh"
  },
- "audio/en/262a49e7cab3.mp3": {
-  "text": "How old are you?",
-  "lang": "en"
- },
  "audio/zh/8a8043daf069.mp3": {
   "text": "我的电脑在桌子上。",
   "lang": "zh"
@@ -222,10 +1386,6 @@
  "audio/zh/28fdbc05ceba.mp3": {
   "text": "你的电话是多少？",
   "lang": "zh"
- },
- "audio/en/3580be197760.mp3": {
-  "text": "What's your phone number?",
-  "lang": "en"
  },
  "audio/zh/838b92c34695.mp3": {
   "text": "电脑太贵了。",
@@ -267,14 +1427,6 @@
   "text": "Can you drive?",
   "lang": "en"
  },
- "audio/zh/504e5919cb9d.mp3": {
-  "text": "你在哪儿工作？",
-  "lang": "zh"
- },
- "audio/en/eb19fd5da42e.mp3": {
-  "text": "Where do you work?",
-  "lang": "en"
- },
  "audio/zh/f8beecf81a31.mp3": {
   "text": "我在公司工作。",
   "lang": "zh"
@@ -305,14 +1457,6 @@
  },
  "audio/en/a6281be9825e.mp3": {
   "text": "Please have a seat! Please have some tea!",
-  "lang": "en"
- },
- "audio/zh/bcadc7863065.mp3": {
-  "text": "现在几点？",
-  "lang": "zh"
- },
- "audio/en/38484c88ae8e.mp3": {
-  "text": "What time is it now?",
   "lang": "en"
  },
  "audio/zh/e9adac187e9a.mp3": {
@@ -363,14 +1507,6 @@
   "text": "He is Chinese.",
   "lang": "en"
  },
- "audio/zh/bc19e06f363a.mp3": {
-  "text": "认识你很高兴！",
-  "lang": "zh"
- },
- "audio/en/0dcd7ea84c49.mp3": {
-  "text": "Nice to meet you!",
-  "lang": "en"
- },
  "audio/zh/6c1ff7f3017b.mp3": {
   "text": "你吃饭了吗？",
   "lang": "zh"
@@ -382,10 +1518,6 @@
  "audio/zh/e02bb68da7bf.mp3": {
   "text": "你住在哪儿？",
   "lang": "zh"
- },
- "audio/en/0f20757090e9.mp3": {
-  "text": "Where do you live?",
-  "lang": "en"
  },
  "audio/zh/a56cf412746a.mp3": {
   "text": "我找王先生。",
@@ -401,14 +1533,6 @@
  },
  "audio/en/e95197ff548d.mp3": {
   "text": "This is my mobile phone.",
-  "lang": "en"
- },
- "audio/zh/9487495af1de.mp3": {
-  "text": "再见！",
-  "lang": "zh"
- },
- "audio/en/2289feaa71dd.mp3": {
-  "text": "Goodbye!",
   "lang": "en"
  },
  "audio/zh/c8ddb2d5de17.mp3": {
@@ -465,14 +1589,6 @@
  },
  "audio/en/47cc08a8688f.mp3": {
   "text": "Would you like some water?",
-  "lang": "en"
- },
- "audio/zh/900a084a0883.mp3": {
-  "text": "喂，你好！",
-  "lang": "zh"
- },
- "audio/en/0cdd5fc4eb71.mp3": {
-  "text": "Hello? (on the phone)",
   "lang": "en"
  },
  "audio/zh/0315fefaa55b.mp3": {
@@ -539,14 +1655,6 @@
   "text": "Beijing is very cold.",
   "lang": "en"
  },
- "audio/zh/e4c87b046a8d.mp3": {
-  "text": "明天见！",
-  "lang": "zh"
- },
- "audio/en/5983129398f9.mp3": {
-  "text": "See you tomorrow!",
-  "lang": "en"
- },
  "audio/zh/5fbd4ce1315f.mp3": {
   "text": "我有一个儿子。",
   "lang": "zh"
@@ -571,44 +1679,12 @@
   "text": "It's very busy now.",
   "lang": "en"
  },
- "audio/zh/f37ab06481d0.mp3": {
-  "text": "你好！你叫什么名字？",
-  "lang": "zh"
- },
- "audio/en/8179e8e9f04b.mp3": {
-  "text": "Hi! What's your name?",
-  "lang": "en"
- },
- "audio/zh/638ad349f402.mp3": {
-  "text": "我叫小明。你呢？",
-  "lang": "zh"
- },
- "audio/en/eb9d31cfa762.mp3": {
-  "text": "I'm Xiaoming. And you?",
-  "lang": "en"
- },
  "audio/zh/534298975547.mp3": {
   "text": "我叫，。认识你很高兴！",
   "lang": "zh"
  },
  "audio/en/aa41205ffb4b.mp3": {
   "text": "I'm …. Nice to meet you!",
-  "lang": "en"
- },
- "audio/zh/0e8bce8183db.mp3": {
-  "text": "你是哪国人？",
-  "lang": "zh"
- },
- "audio/en/6cb1b8635dfc.mp3": {
-  "text": "Which country are you from?",
-  "lang": "en"
- },
- "audio/zh/15752827e763.mp3": {
-  "text": "我是越南人。",
-  "lang": "zh"
- },
- "audio/en/bd38f6a99860.mp3": {
-  "text": "I'm Vietnamese.",
   "lang": "en"
  },
  "audio/zh/54430555bb06.mp3": {
@@ -1101,14 +2177,6 @@
  },
  "audio/en/1cda56b4d881.mp3": {
   "text": "She works at a hospital.",
-  "lang": "en"
- },
- "audio/zh/87425a73d4a1.mp3": {
-  "text": "你做什么工作？",
-  "lang": "zh"
- },
- "audio/en/faf30825c961.mp3": {
-  "text": "What do you do?",
   "lang": "en"
  },
  "audio/zh/90864a858b1f.mp3": {
@@ -1763,14 +2831,6 @@
   "text": "Sunday evening.",
   "lang": "en"
  },
- "audio/zh/63b956cc8b9b.mp3": {
-  "text": "你明天有时间吗？",
-  "lang": "zh"
- },
- "audio/en/233d1a9a71fb.mp3": {
-  "text": "Are you free tomorrow?",
-  "lang": "en"
- },
  "audio/zh/976b755a8ef9.mp3": {
   "text": "我们星期五下午三点见。",
   "lang": "zh"
@@ -2243,10 +3303,6 @@
   "text": "1,200 yuan in total.",
   "lang": "en"
  },
- "audio/zh/10ab2bd215a5.mp3": {
-  "text": "太贵了！",
-  "lang": "zh"
- },
  "audio/en/f46232fed06e.mp3": {
   "text": "Too expensive!",
   "lang": "en"
@@ -2329,14 +3385,6 @@
  },
  "audio/en/dd33fbc4c3c2.mp3": {
   "text": "We sell cups.",
-  "lang": "en"
- },
- "audio/zh/fbeac7bc2d9f.mp3": {
-  "text": "这个多少钱？",
-  "lang": "zh"
- },
- "audio/en/91b09bb7cbe5.mp3": {
-  "text": "How much is this?",
   "lang": "en"
  },
  "audio/zh/88239b667189.mp3": {
@@ -2507,18 +3555,6 @@
   "text": "Tonight I'm treating you to dinner.",
   "lang": "en"
  },
- "audio/zh/9c1192c46221.mp3": {
-  "text": "你想吃什么？",
-  "lang": "zh"
- },
- "audio/en/31052c040c4c.mp3": {
-  "text": "What would you like to eat?",
-  "lang": "en"
- },
- "audio/zh/eab126a8cd88.mp3": {
-  "text": "我想吃饺子。",
-  "lang": "zh"
- },
  "audio/en/5183f652c0b5.mp3": {
   "text": "I'd like dumplings.",
   "lang": "en"
@@ -2617,14 +3653,6 @@
  },
  "audio/en/54a48056c23c.mp3": {
   "text": "I'll treat you to a meal.",
-  "lang": "en"
- },
- "audio/zh/a3564d820c60.mp3": {
-  "text": "你喜欢喝茶吗？",
-  "lang": "zh"
- },
- "audio/en/367e43f677fb.mp3": {
-  "text": "Do you like tea?",
   "lang": "en"
  },
  "audio/zh/1c0a8fddb2eb.mp3": {
@@ -2910,10 +3938,6 @@
  "audio/en/b18494841f49.mp3": {
   "text": "Which room are you in?",
   "lang": "en"
- },
- "audio/zh/022be765a484.mp3": {
-  "text": "今天很热。",
-  "lang": "zh"
  },
  "audio/en/b92c6fa1d6a7.mp3": {
   "text": "It's very hot today.",
@@ -3653,14 +4677,6 @@
  },
  "audio/en/e382ecaf1cff.mp3": {
   "text": "Let me have a look.",
-  "lang": "en"
- },
- "audio/zh/4f48c87987f4.mp3": {
-  "text": "你在哪儿？",
-  "lang": "zh"
- },
- "audio/en/d4a269eeca8e.mp3": {
-  "text": "Where are you?",
   "lang": "en"
  },
  "audio/zh/e652abb31771.mp3": {
